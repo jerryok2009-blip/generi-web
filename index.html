@@ -1002,30 +1002,43 @@ footer a:hover{color:#fff}
     submitBtn.disabled = true;
     submitBtn.textContent = "보내는 중…";
     formMsg.className = "form-msg"; formMsg.textContent = "";
-    fetch("/api/inquiry", {
+    // 1) 서버 API: DB 저장(+환경변수 있으면 메일)  2) 브라우저에서 FormSubmit으로 담당자 메일 발송
+    var apiCall = fetch("/api/inquiry", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
       body: JSON.stringify(payload)
-    })
-    .then(function(res){
-      return res.json().catch(function(){ return {}; }).then(function(data){
-        return {status: res.status, data: data};
-      });
-    })
-    .then(function(r){
-      var d = r.data || {};
-      if (d.ok) {
-        var text = d.message || "문의가 접수되었습니다. 확인 후 연락드리겠습니다.";
-        if (d.stored && d.emailed) text += " (접수 저장과 담당자 메일 발송이 완료되었습니다.)";
+    }).then(function(res){
+      return res.json().catch(function(){ return {}; });
+    }).catch(function(){ return {}; });
+    var mailCall = fetch("https://formsubmit.co/ajax/sales@generi.cloud", {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "Accept": "application/json"},
+      body: JSON.stringify({
+        name: payload.name,
+        contact: payload.contact,
+        email: payload.email,
+        topic: payload.topic,
+        message: payload.message,
+        _subject: "[제너리 홈페이지 문의] " + payload.topic + " - " + payload.name,
+        _template: "table",
+        _captcha: "false"
+      })
+    }).then(function(res){
+      return res.json().catch(function(){ return {}; });
+    }).catch(function(){ return {}; });
+    Promise.all([apiCall, mailCall]).then(function(results){
+      var d = results[0] || {}, m = results[1] || {};
+      var mailed = d.emailed || String(m.success).toLowerCase() === "true";
+      if (d.ok || mailed) {
+        var text = "문의가 접수되었습니다. 확인 후 연락드리겠습니다.";
+        if (d.stored && mailed) text += " (접수 저장과 담당자 메일 발송이 완료되었습니다.)";
+        else if (mailed) text += " (담당자 메일로 발송되었습니다.)";
         else if (d.stored) text += " (접수가 저장되었습니다.)";
         showMsg(true, text);
         form.reset();
       } else {
-        showMsg(false, d.message || "문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 sales@generi.cloud로 메일을 보내 주세요.");
+        showMsg(false, "문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 sales@generi.cloud로 메일을 보내 주세요.");
       }
-    })
-    .catch(function(){
-      showMsg(false, "네트워크 오류로 문의를 보내지 못했습니다. 잠시 후 다시 시도하시거나 sales@generi.cloud로 메일을 보내 주세요.");
     })
     .finally(function(){
       submitBtn.disabled = false;
