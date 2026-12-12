@@ -161,6 +161,13 @@ def parse_feed(xml_bytes, default_category, now):
             title = title[: -(len(source) + 3)].strip()
         if not title or not url:
             continue
+        # 한국어 기사만: 제목에 한글이 충분히 있어야 한다(해외 번역 기사 제외).
+        hangul = len(re.findall(r"[가-힣]", title))
+        if hangul < 6:
+            continue
+        # 해외 매체 번역 기사 제외: 출처가 도메인 형태이거나 한글이 없으면 거른다.
+        if source and not re.search(r"[가-힣]", source):
+            continue
 
         published = None
         pub_date = node.findtext("pubDate")
