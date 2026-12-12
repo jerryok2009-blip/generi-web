@@ -134,6 +134,37 @@ header.scrolled .menu-btn span{background:var(--ink)}
 .bar.hot{background:linear-gradient(180deg,#f87171,var(--red))}
 .bar-label{font-size:13px;color:rgba(255,255,255,.55);font-weight:600}
 
+
+/* Shipment dashboard (virtual data) */
+.dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.kpi{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;background:rgba(255,255,255,.03)}
+.kpi .k-label{font-size:13px;font-weight:700;color:rgba(255,255,255,.55);letter-spacing:.06em}
+.kpi .k-num{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:8px}
+.kpi .k-num small{font-size:.45em;font-weight:700;color:var(--accent2);margin-left:4px}
+.kpi .k-sub{font-size:13.5px;color:rgba(255,255,255,.55);margin-top:6px}
+.kpi .up{color:#86efac;font-weight:800}
+.dash-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
+.dash-panel{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px;background:rgba(255,255,255,.03);min-width:0}
+.dash-panel h4{font-size:17px;margin-bottom:4px}
+.dash-panel .cap{color:rgba(255,255,255,.55);font-size:13.5px;margin-bottom:20px}
+.dash .bars{height:170px}
+.hbar-row{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:12px;padding:9px 0;border-top:1px solid rgba(255,255,255,.08);font-size:14.5px}
+.hbar-row:first-of-type{border-top:0}
+.hbar-track{height:10px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}
+.hbar-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.1s cubic-bezier(.4,0,.2,1)}
+.hbar-val{text-align:right;font-weight:800;color:rgba(255,255,255,.85)}
+.ship-list{margin-top:4px}
+.ship-row{display:grid;grid-template-columns:56px 1fr auto auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.08);font-size:14.5px}
+.ship-row:first-child{border-top:0}
+.ship-time{color:rgba(255,255,255,.5);font-weight:700;font-variant-numeric:tabular-nums}
+.ship-who b{font-weight:800}
+.ship-who span{color:rgba(255,255,255,.55);margin-left:8px;font-size:13.5px}
+.ship-ton{font-weight:800;font-variant-numeric:tabular-nums}
+.ship-state{font-size:12px;font-weight:800;color:#86efac;border:1px solid rgba(134,239,172,.4);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.dash-note{margin-top:22px;font-size:13.5px;color:rgba(255,255,255,.55)}
+@media(max-width:900px){.dash-kpis{grid-template-columns:1fr 1fr}.dash-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.ship-row{grid-template-columns:48px 1fr auto}.ship-state{display:none}.hbar-row{grid-template-columns:82px 1fr 40px}}
+
 /* Services */
 .service{display:grid;grid-template-columns:110px 1fr 1.15fr;gap:36px;padding:52px 0;border-top:1px solid var(--line);align-items:start}
 .service:last-child{border-bottom:1px solid var(--line)}
@@ -431,6 +462,72 @@ footer a:hover{color:#fff}
         </ul>
       </article>
 
+
+      <div class="board dash reveal" id="dashBoard" aria-label="출하 대시보드 예시 화면, 가상 데이터">
+        <div class="board-head">
+          <div>
+            <h3>출하 대시보드</h3>
+            <p class="sub">오늘 출하부터 월 누계, 거래처 순위, 실시간 출하 목록까지. 경영이 아침에 한 화면으로 보는 현황판입니다.</p>
+          </div>
+          <span class="live">예시 화면 · 가상 데이터</span>
+        </div>
+
+        <div class="dash-kpis">
+          <div class="kpi"><p class="k-label">오늘 출하</p><p class="k-num"><span data-count="128">0</span><small>건</small></p><p class="k-sub">어제 같은 시간보다 <span class="up">▲ 12건</span></p></div>
+          <div class="kpi"><p class="k-label">오늘 출하량</p><p class="k-num"><span data-count="2450">0</span><small>톤</small></p><p class="k-sub">차량 42대 운행 중</p></div>
+          <div class="kpi"><p class="k-label">월 누계 출하량</p><p class="k-num"><span data-count="48200">0</span><small>톤</small></p><p class="k-sub">일자별 누계 자동 집계</p></div>
+          <div class="kpi"><p class="k-label">전월 같은 기간 대비</p><p class="k-num"><span class="up">+8.4%</span></p><p class="k-sub">출하량 기준 (가상 수치)</p></div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-panel">
+            <h4>일별 출하 추이</h4>
+            <p class="cap">최근 7일 출하 건수 (가상 데이터)</p>
+            <div class="bars" id="dashBars">
+              <div class="bar-col"><span class="bar-val">112</span><div class="bar" data-h="66"></div><span class="bar-label">월</span></div>
+              <div class="bar-col"><span class="bar-val">126</span><div class="bar" data-h="74"></div><span class="bar-label">화</span></div>
+              <div class="bar-col"><span class="bar-val">98</span><div class="bar" data-h="58"></div><span class="bar-label">수</span></div>
+              <div class="bar-col"><span class="bar-val">141</span><div class="bar" data-h="83"></div><span class="bar-label">목</span></div>
+              <div class="bar-col"><span class="bar-val">152</span><div class="bar" data-h="90"></div><span class="bar-label">금</span></div>
+              <div class="bar-col"><span class="bar-val">87</span><div class="bar" data-h="51"></div><span class="bar-label">토</span></div>
+              <div class="bar-col"><span class="bar-val">128</span><div class="bar" data-h="75"></div><span class="bar-label">오늘</span></div>
+            </div>
+          </div>
+
+          <div class="dash-panel">
+            <h4>제품별 비중</h4>
+            <p class="cap">이번 달 출하량 기준 (가상 데이터)</p>
+            <div class="hbar-row"><span>쇄석 40mm</span><div class="hbar-track"><div class="hbar-fill" data-w="38"></div></div><span class="hbar-val">38%</span></div>
+            <div class="hbar-row"><span>쇄석 25mm</span><div class="hbar-track"><div class="hbar-fill" data-w="27"></div></div><span class="hbar-val">27%</span></div>
+            <div class="hbar-row"><span>세척모래</span><div class="hbar-track"><div class="hbar-fill" data-w="21"></div></div><span class="hbar-val">21%</span></div>
+            <div class="hbar-row"><span>기타</span><div class="hbar-track"><div class="hbar-fill" data-w="14"></div></div><span class="hbar-val">14%</span></div>
+          </div>
+
+          <div class="dash-panel">
+            <h4>거래처 TOP 5</h4>
+            <p class="cap">이번 달 출하 비중 · 가상 거래처명</p>
+            <div class="hbar-row"><span>A건설</span><div class="hbar-track"><div class="hbar-fill" data-w="100"></div></div><span class="hbar-val">32%</span></div>
+            <div class="hbar-row"><span>B레미콘</span><div class="hbar-track"><div class="hbar-fill" data-w="75"></div></div><span class="hbar-val">24%</span></div>
+            <div class="hbar-row"><span>C토건</span><div class="hbar-track"><div class="hbar-fill" data-w="56"></div></div><span class="hbar-val">18%</span></div>
+            <div class="hbar-row"><span>D아스콘</span><div class="hbar-track"><div class="hbar-fill" data-w="47"></div></div><span class="hbar-val">15%</span></div>
+            <div class="hbar-row"><span>E건설</span><div class="hbar-track"><div class="hbar-fill" data-w="34"></div></div><span class="hbar-val">11%</span></div>
+          </div>
+
+          <div class="dash-panel">
+            <h4>실시간 출하 목록</h4>
+            <p class="cap">방금 나간 차량부터 (가상 데이터)</p>
+            <div class="ship-list">
+              <div class="ship-row"><span class="ship-time">09:42</span><span class="ship-who"><b>A건설</b><span>쇄석 40mm · 차량 07호</span></span><span class="ship-ton">25톤</span><span class="ship-state">출하 완료</span></div>
+              <div class="ship-row"><span class="ship-time">09:35</span><span class="ship-who"><b>B레미콘</b><span>세척모래 · 차량 12호</span></span><span class="ship-ton">24톤</span><span class="ship-state">출하 완료</span></div>
+              <div class="ship-row"><span class="ship-time">09:28</span><span class="ship-who"><b>C토건</b><span>쇄석 25mm · 차량 03호</span></span><span class="ship-ton">25톤</span><span class="ship-state">출하 완료</span></div>
+              <div class="ship-row"><span class="ship-time">09:17</span><span class="ship-who"><b>D아스콘</b><span>쇄석 40mm · 차량 21호</span></span><span class="ship-ton">24톤</span><span class="ship-state">출하 완료</span></div>
+              <div class="ship-row"><span class="ship-time">09:05</span><span class="ship-who"><b>E건설</b><span>세척모래 · 차량 09호</span></span><span class="ship-ton">25톤</span><span class="ship-state">출하 완료</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="dash-note">※ 위 대시보드는 실제 구축 화면의 구성을 보여주는 예시로, 수치와 거래처명은 모두 가상 데이터입니다. 실제 고객사 데이터는 표시되지 않습니다.</p>
+      </div>
+
       <div class="board reveal" aria-label="생산진행 현황판 예시">
         <div class="board-head">
           <div>
@@ -600,8 +697,8 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow">News</p>
-      <h2>제너리가 주목하는 소식</h2>
-      <p>AI, AX·제조, 보안 분야의 소식을 골라 요약하고, 제너리의 관점을 함께 적습니다.</p>
+      <h2>매일 가장 중요한 소식 2건</h2>
+      <p>AI, AX·제조, 보안 분야 소식 중 매일 가장 중요한 2건만 골라 요약하고, 제너리의 관점을 함께 적습니다.</p>
     </div>
     <div class="news-filters" id="newsFilters" role="tablist" aria-label="뉴스 분류 필터">
       <button class="filter-btn active" data-filter="전체">전체</button>
@@ -816,12 +913,12 @@ footer a:hover{color:#fff}
   /* Reveal + count-up + bars */
   function countUp(el){
     var target = parseInt(el.getAttribute("data-count"), 10);
-    if (reduced) { el.textContent = target; return; }
+    if (reduced) { el.textContent = target.toLocaleString("ko-KR"); return; }
     var start = null, dur = 1400;
     function step(ts){
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString("ko-KR");
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -839,6 +936,14 @@ footer a:hover{color:#fff}
       e.target.classList.add("in");
       e.target.querySelectorAll("[data-count]").forEach(countUp);
       if (e.target.querySelector("#bars")) fillBars();
+      if (e.target.id === "dashBoard") {
+        e.target.querySelectorAll("#dashBars .bar").forEach(function(b, i){
+          setTimeout(function(){ b.style.height = b.getAttribute("data-h") + "%"; }, reduced ? 0 : i * 90);
+        });
+        e.target.querySelectorAll(".hbar-fill").forEach(function(b, i){
+          setTimeout(function(){ b.style.width = b.getAttribute("data-w") + "%"; }, reduced ? 0 : i * 80);
+        });
+      }
       io.unobserve(e.target);
     });
   }, {threshold: 0.18});

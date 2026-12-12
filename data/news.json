@@ -2,171 +2,34 @@
   "updated_at": "2026-12-12T18:33:02.678142+00:00",
   "items": [
     {
-      "id": "4316a5f98515",
-      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
-      "date": "2026-12-12T17:00:35+00:00",
-      "category": "보안",
-      "summary": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근 데일리시큐\n'[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근' 관련 보도가 나왔습니다.\n보안 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "취약점",
-        "시스템"
-      ],
-      "perspective": "제너리 관점: '취약점' 이슈는 취약점 점검과 패치 체계를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있음을 시사합니다.",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJEMHc2ZTdoei1GbWN3eUllcGktbTFQTWdrc3lZSGJpbTV3TWx5ZWY1QkU0allwNTl6czhjcEgwTFo1UnR6NGtOY0otRk1rMUkySFdTMXpfLVp0UjFFbDBac3JyQW1WSnFmTw?oc=5"
-    },
-    {
-      "id": "ca376da93237",
-      "title": "연세대학교 공학인공지능연구소, ‘2026 공학 AI Plus 포럼’ 성료…데니스 홍 교수 기조 강연",
-      "date": "2026-12-12T12:57:24+00:00",
-      "category": "AI",
-      "summary": "연세대학교 공학인공지능연구소, ‘2026 공학 AI Plus 포럼’ 성료…데니스 홍 교수 기조 강연 한국강사신문\n'연세대학교 공학인공지능연구소, ‘2026 공학 AI Plus 포럼’ 성료…데니스 홍 교수 기조 강연' 관련 보도가 나왔습니다.\nAI 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "인공지능",
-        "AI"
-      ],
-      "perspective": "제너리 관점: '인공지능' 흐름은 현장 업무에 AI를 붙일 때 비용·정확도·보안을 함께 설계해야 한다는 점을 보여줍니다.",
-      "source": "한국강사신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZ2ZkUGJIU3RWX01DVzJINXlORTM5TWtqbFJMWW9GeUJ1US1UV1UyczFUWVJucmkwNzNwZEtFVnItZjkzYnU1SlZhck9abkkxMWx1UWpfZTlCREZjTDVmdG14a1VyazVrRWQ0SzRLWFo?oc=5"
-    },
-    {
-      "id": "de2ce5c4683f",
-      "title": "오픈AI와 앤트로픽, 수학 연구까지 영역 확장…인공지능이 바꾸는 난제 해결 방식",
-      "date": "2026-12-12T12:56:11+00:00",
-      "category": "AI",
-      "summary": "오픈AI와 앤트로픽, 수학 연구까지 영역 확장…인공지능이 바꾸는 난제 해결 방식 제민일보\n'오픈AI와 앤트로픽, 수학 연구까지 영역 확장…인공지능이 바꾸는 난제 해결 방식' 관련 보도가 나왔습니다.\nAI 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "인공지능",
-        "AI"
-      ],
-      "perspective": "제너리 관점: '인공지능' 흐름은 현장 업무에 AI를 붙일 때 비용·정확도·보안을 함께 설계해야 한다는 점을 보여줍니다.",
-      "source": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3X2RiVzVwOXUtam9mc0lna0YyaGNWY0hjdG51eldNWkdmdnFzb1ZhT0hYTTVjOTVPWHNKRkhuM3hUaVBFNlhpLUo3MDBJTmVlUDhpdTYyTlJ3Yzhpd2tSbkF3bE03QQ?oc=5"
-    },
-    {
-      "id": "55d8321be4e1",
-      "title": "경산시, 인공지능 전환(AX) 시대 미래산업 전략과 기업 성장 생태계 구축에 박차",
-      "date": "2026-12-12T12:53:04+00:00",
-      "category": "AI",
-      "summary": "경산시, 인공지능 전환(AX) 시대 미래산업 전략과 기업 성장 생태계 구축에 박차 한국방송뉴스\n'경산시, 인공지능 전환(AX) 시대 미래산업 전략과 기업 성장 생태계 구축에 박차' 관련 보도가 나왔습니다.\nAI 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "인공지능",
-        "전환"
-      ],
-      "perspective": "제너리 관점: '인공지능' 흐름은 현장 업무에 AI를 붙일 때 비용·정확도·보안을 함께 설계해야 한다는 점을 보여줍니다.",
-      "source": "한국방송뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0MDhQX3VKNmdlbXBqQUxEeW1YdlVRRXNUcmZGejhfY2RWNmQ2UUNYVzhITUVGdU5xSzl3NTB2ZjRKTWdOOXdtdmozVktGaXg5ZEphR1loSnAxMUNGOHc?oc=5"
-    },
-    {
-      "id": "b1a13c059802",
-      "title": "이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자”",
-      "date": "2026-12-12T12:17:42+00:00",
-      "category": "AI",
-      "summary": "이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자” KBC광주방송\n'이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자”' 관련 보도가 나왔습니다.\nAI 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "AI"
-      ],
-      "perspective": "제너리 관점: 'AI' 흐름은 현장 업무에 AI를 붙일 때 비용·정확도·보안을 함께 설계해야 한다는 점을 보여줍니다.",
-      "source": "KBC광주방송",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ET3FOWFNkeEUyeXJQZEdEVlZkT1hCU0RCSElaS0tHaU9GWkVacnV4NjlRYVN4ZEpkSUdBV1RYdU9yT0tTdjZPRmtwOVFUQWFSUnhtMVpPS0dNV2Y5TTkyUw?oc=5"
-    },
-    {
-      "id": "940058b603ea",
-      "title": "한국장학재단, 공공기관 디지털 협력 협의회 정보보안소위 우수상 수상",
-      "date": "2026-12-12T06:03:38+00:00",
-      "category": "보안",
-      "summary": "한국장학재단, 공공기관 디지털 협력 협의회 정보보안소위 우수상 수상 포인트데일리\n'한국장학재단, 공공기관 디지털 협력 협의회 정보보안소위 우수상 수상' 관련 보도가 나왔습니다.\n보안 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "정보보안",
-        "보안"
-      ],
-      "perspective": "제너리 관점: '정보보안' 이슈는 취약점 점검과 패치 체계를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있음을 시사합니다.",
-      "source": "포인트데일리",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zU3ZBZS1EVXNILXVYSk41ZE1sT2pTakJLd3FJMWpWZ1ZjRW01X09ON0p3UVdadEVVZm53S2RzQjNpbDZtMXBOZzBDdjR0SGV4VEtLOVpiQmxnT1ZkUi1IRmZNQVV2QTVPOTF6QU1jcWzSAXRBVV95cUxOT1RVM1pjaWpoTVc4RzNTUGQ2UkxSQVpua0FQTTBmcGx1U0x3QThEcmpCVE9MQnFWQndoUVk5Y3Z1M3dOM2dlY0hrNjZ3TW1fNFI2aW9HcmZDQWxHelpCdnhWN0toSE1OMnFtcldGT281Q20zRA?oc=5"
-    },
-    {
-      "id": "36bde46cb1be",
-      "title": "정보보안 꿈나무 곽도훈 학생, 구글 크롬 보안 취약점 발견…구글 취약점 보상 프로그램서 실력 입증",
-      "date": "2026-12-12T05:57:21+00:00",
-      "category": "보안",
-      "summary": "정보보안 꿈나무 곽도훈 학생, 구글 크롬 보안 취약점 발견…구글 취약점 보상 프로그램서 실력 입증 데일리시큐\n'정보보안 꿈나무 곽도훈 학생, 구글 크롬 보안 취약점 발견…구글 취약점 보상 프로그램서 실력 입증' 관련 보도가 나왔습니다.\n보안 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "정보보안",
-        "보안",
-        "취약점"
-      ],
-      "perspective": "제너리 관점: '정보보안' 이슈는 취약점 점검과 패치 체계를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있음을 시사합니다.",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUTcyelU3blhRWDhybjZFakJPLTJFeHVXT2xMNF9wOGh4aE9LSnVPbU1qSUcwRVpHWFloQTVaOG1mMngzUXNxM3I0NzBvaUhfRzVNb3lTdlMyMmF6VWpYWFdoSkF5NXJ6Wl9mWQ?oc=5"
-    },
-    {
-      "id": "e88ad39053f1",
-      "title": "피아이이, AW 2026서 자율제조 및 AX 실현 위한 엔드 투 엔드 스마트 팩토리 솔루션 공개",
-      "date": "2026-12-11T18:44:43+00:00",
-      "category": "AX·제조",
-      "summary": "피아이이, AW 2026서 자율제조 및 AX 실현 위한 엔드 투 엔드 스마트 팩토리 솔루션 공개 아이씨엔매거진\n'피아이이, AW 2026서 자율제조 및 AX 실현 위한 엔드 투 엔드 스마트 팩토리 솔루션 공개' 관련 보도가 나왔습니다.\nAX·제조 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "제조"
-      ],
-      "perspective": "제너리 관점: '제조' 사례처럼 제조·ERP 전환은 기존 시스템을 버리는 일이 아니라 데이터부터 정리해 단계적으로 바꾸는 일이 핵심입니다.",
-      "source": "아이씨엔매거진",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUWFRV2RzVTdzZ1VjSENLdTdzS3BFQVRJenlhb0REa2JqcXJzRDJqYWpoRGpuRWQ1cUs4UTRieWpqV1lyb3FiY2NKX0xXcnRjcDZjNFZzVndPd05qUVRweEVUTnJsSWVKYVo5MTRvb29PVGF6VWloSHMxT0h2NU9JSEdLRy0tbXJ4TE55X2lzSHRpSk8zcTc5TkFreXJ2ZDBGRjRpUVBocV9Rd1lVMGcxbzhLMXZweW40a05LWjg0QkhFdFE0WXVmYUVKWVRHbHgtaFRxaHdmcGlMVmNNbThieDFwNlVaZU5fbGZFd21sVDFoU2xRM204aGlodURucFM1UGFEVGtHTzc2RHJySnhwcWEtSFZOOTRZM0dKNml0SFMweEJxRmpvdzE2MnB0UTRreG1QSEY0UEduaGNIb2pB?oc=5"
-    },
-    {
-      "id": "c3a9692f519c",
-      "title": "마크롱·해리 왕자 여권 자료 노출…6개국 출입국망 취약점",
-      "date": "2026-12-11T16:23:00+00:00",
-      "category": "보안",
-      "summary": "마크롱·해리 왕자 여권 자료 노출…6개국 출입국망 취약점 재경일보\n'마크롱·해리 왕자 여권 자료 노출…6개국 출입국망 취약점' 관련 보도가 나왔습니다.\n보안 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "취약점"
-      ],
-      "perspective": "제너리 관점: '취약점' 이슈는 취약점 점검과 패치 체계를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있음을 시사합니다.",
-      "source": "재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iTGpWQnJ0OExIVjF4QzBWYlZlZWpGY2czMi1waW9FckNSSm81TU1iVEJ5ckFmRmxJUUExcVlySnBhZXY1Q3NSYUN4SQ?oc=5"
-    },
-    {
-      "id": "e60f5c268392",
-      "title": "코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시",
-      "date": "2026-12-11T01:29:54+00:00",
-      "category": "AX·제조",
-      "summary": "코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시 전자신문\n'코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시' 관련 보도가 나왔습니다.\nAX·제조 분야의 최근 동향을 보여주는 기사입니다.",
-      "tags": [
-        "AI",
-        "스마트팩토리",
-        "제조",
-        "에이전트"
-      ],
-      "perspective": "제너리 관점: 'AI' 사례처럼 제조·ERP 전환은 기존 시스템을 버리는 일이 아니라 데이터부터 정리해 단계적으로 바꾸는 일이 핵심입니다.",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sRzNXVzVodXpfaXVRcHRsSU9ickRINUh2d1dDNmc1Wm1hT0dLSE1tdVRlNmkwSVI5bWxoemRXbDFSTW5lUTAyRS0xTUdWQQ?oc=5"
-    },
-    {
       "id": "1b1945b7818a",
       "title": "중기부 2027년 예산, 실증·인재로 쏠린 배경… 중소 제조 AI 도입률 0.1%",
       "date": "2026-12-10T23:50:00+00:00",
       "category": "AX·제조",
-      "summary": "중기부 2027년 예산, 실증·인재로 쏠린 배경… 중소 제조 AI 도입률 0.1% FA저널\n'중기부 2027년 예산, 실증·인재로 쏠린 배경… 중소 제조 AI 도입률 0.1%' 관련 보도가 나왔습니다.\nAX·제조 분야의 최근 동향을 보여주는 기사입니다.",
+      "summary": "중소 제조기업의 AI 도입률이 0.1%에 그친다는 지적과 함께, 중소벤처기업부 2027년 예산이 실증과 인재 쪽으로 쏠린 배경을 다룬 기사입니다.\n제조 현장의 AI 전환이 아직 시작 단계라는 점을 보여줍니다.",
       "tags": [
-        "AI",
-        "제조"
+        "제조 AI",
+        "AX",
+        "중소기업"
       ],
-      "perspective": "제너리 관점: 'AI' 사례처럼 제조·ERP 전환은 기존 시스템을 버리는 일이 아니라 데이터부터 정리해 단계적으로 바꾸는 일이 핵심입니다.",
+      "perspective": "제조 AX는 거창한 도입보다, 지금 쓰는 시스템의 데이터를 정리해 현황판부터 만드는 단계적 전환이 현실적입니다. 지원 예산이 실증 중심으로 움직이는 만큼, 작게 검증하고 넓히는 순서가 유리합니다.",
       "source": "FA저널",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52UTUyV09fNE80NTF5SlNJbzU2dWttdGdFbnJab2FGYXhMeHJtQkxHOUJoX2pQZmhMMmRnX1kydVdvcHY1ZmJMUU5JQ00zLXRZN3Juc1JseGpBSWE3LTJLSjFCTjluY3ZXVEM4?oc=5"
     },
     {
-      "id": "555021b50fb0",
-      "title": "산업단지공단, 스마트공장 구축지원 산단 특화기업 모집",
-      "date": "2026-12-10T23:33:00+00:00",
-      "category": "AX·제조",
-      "summary": "산업단지공단, 스마트공장 구축지원 산단 특화기업 모집 전파신문\n'산업단지공단, 스마트공장 구축지원 산단 특화기업 모집' 관련 보도가 나왔습니다.\nAX·제조 분야의 최근 동향을 보여주는 기사입니다.",
+      "id": "4316a5f98515",
+      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+      "date": "2026-12-12T17:00:35+00:00",
+      "category": "보안",
+      "summary": "언론중재위원회 전자신청시스템이 해킹돼, 운영체제(OS) 취약점을 악용해 데이터베이스에 접근한 정황이 보도됐습니다.\n공개 시스템의 취약점 관리가 얼마나 중요한지 보여주는 사례입니다.",
       "tags": [
-        "AX·제조"
+        "취약점",
+        "해킹",
+        "보안 점검"
       ],
-      "perspective": "제너리 관점: 'AX·제조' 사례처럼 제조·ERP 전환은 기존 시스템을 버리는 일이 아니라 데이터부터 정리해 단계적으로 바꾸는 일이 핵심입니다.",
-      "source": "전파신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94QXd6eWp2SWhkX3JxbHNMQVpjSkdkOGtLN1hqVVc3OWZTckdxUGF5Z0VfWXA5bWpyOEdOSnJHWG9RLWRDazBnRXVWZjYxNVhMT0ZTTjZFVmZENTlzWkE3SFpkcldsVWdhZ3c?oc=5"
+      "perspective": "외부에 열린 시스템은 OS와 소프트웨어 취약점 점검·패치를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있습니다. 레거시 시스템일수록 외부 연결 지점부터 점검하는 것이 순서입니다.",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJEMHc2ZTdoei1GbWN3eUllcGktbTFQTWdrc3lZSGJpbTV3TWx5ZWY1QkU0allwNTl6czhjcEgwTFo1UnR6NGtOY0otRk1rMUkySFdTMXpfLVp0UjFFbDBac3JyQW1WSnFmTw?oc=5"
     }
   ]
 }
