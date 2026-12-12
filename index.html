@@ -107,31 +107,50 @@ header.scrolled .menu-btn span{background:var(--ink)}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#86efac;border:1px solid rgba(134,239,172,.4);padding:7px 14px;border-radius:999px}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 1.6s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.subway{margin:52px 6px 14px;position:relative}
-.subway-line{position:absolute;left:4%;right:4%;top:26px;height:4px;background:rgba(255,255,255,.18);border-radius:2px}
-.subway-progress{position:absolute;left:4%;top:26px;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:2px;width:0;transition:width .9s cubic-bezier(.4,0,.2,1)}
-.subway-progress.delayed{background:linear-gradient(90deg,var(--accent),var(--red))}
-.stations{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
-.station{text-align:center;position:relative;padding-top:0}
-.station .dot{width:54px;height:54px;margin:0 auto;border-radius:50%;background:var(--dark2);border:3px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;position:relative;z-index:2;transition:border-color .4s,background .4s,transform .4s}
-.station.done .dot{border-color:var(--accent2);background:rgba(6,182,212,.18)}
-.station.active .dot{border-color:#fff;background:var(--accent);transform:scale(1.14);box-shadow:0 0 0 8px rgba(37,99,235,.25)}
-.station.delay .dot{border-color:var(--red);background:rgba(239,68,68,.2);animation:shake .5s ease 2}
-.station .name{font-weight:700;margin-top:14px;font-size:16px}
-.station .state{font-size:13px;color:rgba(255,255,255,.5);min-height:20px}
-.station.delay .state{color:#fca5a5;font-weight:700}
-@keyframes shake{0%,100%{transform:scale(1.14) translateX(0)}25%{transform:scale(1.14) translateX(-3px)}75%{transform:scale(1.14) translateX(3px)}}
-.board-status{margin-top:30px;padding:16px 20px;border:1px solid rgba(255,255,255,.14);border-radius:12px;font-size:15px;color:rgba(255,255,255,.85);display:flex;gap:12px;align-items:center;min-height:56px}
-.board-status .badge{flex:none;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(37,99,235,.3);color:#93c5fd}
-.board-status.warn .badge{background:rgba(239,68,68,.25);color:#fca5a5}
-.chart-wrap{margin-top:36px;border-top:1px solid rgba(255,255,255,.12);padding-top:32px}
-.chart-wrap h4{font-size:18px;margin-bottom:6px}
-.chart-wrap .cap{color:rgba(255,255,255,.55);font-size:14px;margin-bottom:24px}
+/* Production board: order rows x stages (virtual data) */
+.prod-legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;font-weight:700;color:rgba(255,255,255,.65)}
+.prod-legend span{display:inline-flex;align-items:center;gap:7px}
+.prod-legend i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.prod-legend .lg-done{background:var(--accent2)}
+.prod-legend .lg-now{background:var(--accent);box-shadow:0 0 0 3px rgba(37,99,235,.35)}
+.prod-legend .lg-delay{background:var(--red)}
+.prod-legend .lg-wait{background:transparent;border:2px solid rgba(255,255,255,.35)}
+.prod-rows{margin-top:22px;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:rgba(255,255,255,.03);padding:8px clamp(14px,2.5vw,28px) 14px}
+.prod-head,.prod-row{display:grid;grid-template-columns:196px 1fr;gap:clamp(14px,2.5vw,30px);align-items:center}
+.prod-head{padding:16px 0 12px;border-bottom:1px solid rgba(255,255,255,.14);font-size:12.5px;font-weight:800;letter-spacing:.04em;color:rgba(255,255,255,.55)}
+.prod-stages{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.prod-stages span{padding:0 2px;line-height:1.35}
+.prod-stages .grp{color:var(--accent2)}
+.prod-row{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.08);border-radius:10px;transition:background .4s}
+.prod-row:last-child{border-bottom:0}
+.prod-row.spot{background:rgba(37,99,235,.10)}
+.prod-row.is-delay.spot{background:rgba(239,68,68,.10)}
+.prod-meta .ono{font-weight:800;font-size:15.5px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.prod-meta .oitem{color:rgba(255,255,255,.62);font-size:13.5px;margin-top:3px;line-height:1.45}
+.prod-meta .ostate{display:inline-block;margin-top:8px;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;color:#93c5fd;border:1px solid rgba(147,197,253,.45)}
+.prod-row.is-delay .ostate{color:#fca5a5;border-color:rgba(252,165,165,.5)}
+.prod-row.is-done .ostate{color:#86efac;border-color:rgba(134,239,172,.45)}
+.prod-track{position:relative}
+.prod-track::before{content:"";position:absolute;left:7.14%;right:7.14%;top:13px;height:4px;border-radius:2px;background:rgba(255,255,255,.16)}
+.prod-fill{position:absolute;left:7.14%;top:13px;height:4px;border-radius:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.1s cubic-bezier(.4,0,.2,1)}
+.prod-row.is-delay .prod-fill{background:linear-gradient(90deg,var(--accent),var(--red))}
+.prod-dots{display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.pdot{text-align:center}
+.pdot i{width:26px;height:26px;margin:0 auto;border-radius:50%;background:var(--dark2);border:3px solid rgba(255,255,255,.32);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:800;color:transparent;transition:border-color .4s,background .4s,transform .4s;position:relative;z-index:2}
+.pdot.done i{border-color:var(--accent2);background:rgba(6,182,212,.22);color:#a5f3fc}
+.pdot.now i{border-color:#fff;background:var(--accent);color:#fff;transform:scale(1.18);box-shadow:0 0 0 7px rgba(37,99,235,.28);animation:prodPulse 1.8s ease-in-out infinite}
+.pdot.now.delay i{background:var(--red);box-shadow:0 0 0 7px rgba(239,68,68,.28)}
+.pdot .plabel{display:block;margin-top:8px;font-size:12px;font-weight:700;color:rgba(255,255,255,.48);line-height:1.3}
+.pdot.done .plabel{color:rgba(255,255,255,.72)}
+.pdot.now .plabel{color:#fff}
+.pdot.now.delay .plabel{color:#fca5a5}
+@keyframes prodPulse{0%,100%{box-shadow:0 0 0 5px rgba(37,99,235,.30)}50%{box-shadow:0 0 0 10px rgba(37,99,235,.10)}}
+.prod-row.is-delay .pdot.now i{animation-name:prodPulseRed}
+@keyframes prodPulseRed{0%,100%{box-shadow:0 0 0 5px rgba(239,68,68,.32)}50%{box-shadow:0 0 0 10px rgba(239,68,68,.10)}}
 .bars{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(8px,2vw,22px);align-items:end;height:190px}
 .bar-col{display:flex;flex-direction:column;align-items:center;gap:10px;height:100%;justify-content:flex-end}
 .bar-val{font-size:13px;font-weight:700;color:rgba(255,255,255,.8)}
 .bar{width:100%;max-width:56px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--accent2),var(--accent));height:0;transition:height 1.1s cubic-bezier(.4,0,.2,1)}
-.bar.hot{background:linear-gradient(180deg,#f87171,var(--red))}
 .bar-label{font-size:13px;color:rgba(255,255,255,.55);font-weight:600}
 
 
@@ -306,10 +325,11 @@ footer a:hover{color:#fff}
   .news-item{grid-template-columns:1fr;gap:12px}
   .expert-item{grid-template-columns:1fr;gap:8px}
   .form-row{grid-template-columns:1fr}
-  .station .dot{width:42px;height:42px;font-size:13px}
-  .station .name{font-size:14px}
-  .station .state{font-size:12px}
-  .subway-line,.subway-progress{top:20px}
+  .prod-head{display:none}
+  .prod-row{grid-template-columns:1fr;gap:14px}
+  .prod-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .prod-meta .oitem{margin-top:0}
+  .prod-meta .ostate{margin-top:0;margin-left:auto}
 }
 @media(max-width:560px){
   .stats-grid{grid-template-columns:1fr}
@@ -320,6 +340,9 @@ footer a:hover{color:#fff}
   .footer-grid{grid-template-columns:1fr}
   .hero-cta .btn{flex:1}
   .bars{height:150px}
+  .pdot i{width:21px;height:21px;border-width:2.5px;font-size:10.5px}
+  .pdot .plabel{font-size:10.5px}
+  .prod-track::before,.prod-fill{top:10.5px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -371,7 +394,7 @@ footer a:hover{color:#fff}
   </div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track" id="tickerTrack">
-      <span><b>AX 전환</b></span><span>파워빌더 → FastAPI</span><span><b>오라클 → PostgreSQL</b></span><span>회사 전용 AI</span><span><b>Secure RAG</b></span><span>보안 취약점 분석·평가</span><span><b>생산진행 현황판</b></span><span>미출하현황</span><span><b>데이터 이관 검증</b></span><span>AI 교육</span>
+      <span><b>AX 전환</b></span><span>파워빌더 → FastAPI</span><span><b>오라클 → PostgreSQL</b></span><span>회사 전용 AI</span><span><b>Secure RAG</b></span><span>보안 취약점 분석·평가</span><span><b>생산진행 현황판</b></span><span>수주번호별 생산진행</span><span><b>데이터 이관 검증</b></span><span>AI 교육</span>
     </div>
   </div>
 </section>
@@ -391,13 +414,13 @@ footer a:hover{color:#fff}
     </div>
     <div class="stat reveal">
       <div class="stat-num"><span data-count="7">0</span><small>단계</small></div>
-      <div class="stat-label">수주 ~ 출하</div>
-      <p class="stat-desc">수주부터 출하까지 이어지는 업무 흐름을 한 화면에서 관리</p>
+      <div class="stat-label">자재수급 ~ 출하</div>
+      <p class="stat-desc">수주번호별로 자재수급부터 공정·품질검사·출하까지 한 화면에서 관리</p>
     </div>
     <div class="stat reveal">
       <div class="stat-num"><span data-count="2">0</span><small>가지</small></div>
       <div class="stat-label">현황판</div>
-      <p class="stat-desc">미출하현황과 생산진행 현황판으로 현장 상태를 바로 확인</p>
+      <p class="stat-desc">출하 대시보드와 생산진행 현황판으로 현장 상태를 바로 확인</p>
     </div>
   </div>
 </section>
@@ -453,12 +476,12 @@ footer a:hover{color:#fff}
       <article class="case reveal">
         <p class="case-tag">제조 · 생산 관리</p>
         <h3>제조 ERP AX 전환</h3>
-        <p>나뉘어 있던 구매 프로그램과 본 ERP를 하나의 구조로 합치고, 수주부터 출하까지 7단계 흐름을 현황판으로 한눈에 볼 수 있게 재설계했습니다.</p>
+        <p>나뉘어 있던 구매 프로그램과 본 ERP를 하나의 구조로 합치고, 수주번호별로 자재수급(외주 포함)부터 공정·품질검사·출하까지의 흐름을 현황판으로 한눈에 볼 수 있게 재설계했습니다.</p>
         <ul>
           <li>기초정보 · 수주 · 구매 · 생산 · 품질 통합</li>
           <li>재설계 화면 22개, 핵심 업무 중심 간소화</li>
           <li>데이터 이관 후 행·금액 일치 검증</li>
-          <li>미출하현황 · 생산진행 현황판 제공</li>
+          <li>수주번호별 생산진행 현황판 제공</li>
         </ul>
       </article>
 
@@ -528,42 +551,51 @@ footer a:hover{color:#fff}
         <p class="dash-note">※ 위 대시보드는 실제 구축 화면의 구성을 보여주는 예시로, 수치와 거래처명은 모두 가상 데이터입니다. 실제 고객사 데이터는 표시되지 않습니다.</p>
       </div>
 
-      <div class="board reveal" aria-label="생산진행 현황판 예시">
+      <div class="board reveal" id="prodBoard" aria-label="생산진행 현황판 예시 화면, 가상 데이터">
         <div class="board-head">
           <div>
             <h3>생산진행 현황판</h3>
-            <p class="sub">수주 → 구매 → 생산 → 품질 → 출하. 작업이 어디까지 왔는지, 어디서 늦어지는지를 지하철 노선도처럼 한눈에 보여줍니다. (예시 화면)</p>
+            <p class="sub">수주번호마다 한 줄씩, 자재수급(외주 포함)부터 공정 단위별(절단 · 가공 · 조립 · 도장), 품질검사, 출하까지 어디까지 왔는지 지하철 노선도처럼 보여줍니다. 늦어지는 건은 붉게 표시합니다.</p>
           </div>
-          <span class="live">실시간 현황 예시</span>
+          <span class="live">예시 화면 · 가상 데이터</span>
         </div>
-        <div class="subway" id="subway">
-          <div class="subway-line"></div>
-          <div class="subway-progress" id="subwayProgress"></div>
-          <div class="stations" id="stations">
-            <div class="station" data-name="수주"><div class="dot">수주</div><div class="name">수주</div><div class="state"></div></div>
-            <div class="station" data-name="구매"><div class="dot">구매</div><div class="name">구매</div><div class="state"></div></div>
-            <div class="station" data-name="생산"><div class="dot">생산</div><div class="name">생산</div><div class="state"></div></div>
-            <div class="station" data-name="품질"><div class="dot">품질</div><div class="name">품질</div><div class="state"></div></div>
-            <div class="station" data-name="출하"><div class="dot">출하</div><div class="name">출하</div><div class="state"></div></div>
+        <div class="prod-legend" aria-hidden="true">
+          <span><i class="lg-done"></i>완료 단계</span>
+          <span><i class="lg-now"></i>현재 단계 · 정상</span>
+          <span><i class="lg-delay"></i>현재 단계 · 지연</span>
+          <span><i class="lg-wait"></i>대기 단계</span>
+        </div>
+        <div class="prod-rows">
+          <div class="prod-head" aria-hidden="true"><span>수주번호 · 품목 / 거래처</span><div class="prod-stages"><span class="">자재수급<br>(외주 포함)</span><span class="grp">절단</span><span class="grp">가공</span><span class="grp">조립</span><span class="grp">도장</span><span class="">품질검사</span><span class="">출하</span></div></div>
+          <div class="prod-row " data-note="자재수급과 절단·가공을 마치고 조립 공정에서 정상 진행 중입니다." aria-label="SO-2412-001 프레임 ASSY · F기계, 현재 조립 단계, 조립 진행 중 · 정상">
+            <div class="prod-meta"><p class="ono">SO-2412-001</p><p class="oitem">프레임 ASSY · F기계</p><span class="ostate">조립 진행 중 · 정상</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="42.86"></div><div class="prod-dots"><div class="pdot done"><i>✓</i><span class="plabel">자재수급</span></div><div class="pdot done"><i>✓</i><span class="plabel">절단</span></div><div class="pdot done"><i>✓</i><span class="plabel">가공</span></div><div class="pdot now"><i>●</i><span class="plabel">조립</span></div><div class="pdot "><i></i><span class="plabel">도장</span></div><div class="pdot "><i></i><span class="plabel">품질검사</span></div><div class="pdot "><i></i><span class="plabel">출하</span></div></div></div>
+          </div>
+          <div class="prod-row is-delay" data-note="가공 공정에서 지연이 발생해 붉게 표시하고, 지연 사유와 회복 일정을 함께 확인합니다." aria-label="SO-2412-002 브라켓 세트 · G산업, 현재 가공 단계, 가공 지연">
+            <div class="prod-meta"><p class="ono">SO-2412-002</p><p class="oitem">브라켓 세트 · G산업</p><span class="ostate">가공 지연</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="28.57"></div><div class="prod-dots"><div class="pdot done"><i>✓</i><span class="plabel">자재수급</span></div><div class="pdot done"><i>✓</i><span class="plabel">절단</span></div><div class="pdot now delay"><i>!</i><span class="plabel">가공</span></div><div class="pdot "><i></i><span class="plabel">조립</span></div><div class="pdot "><i></i><span class="plabel">도장</span></div><div class="pdot "><i></i><span class="plabel">품질검사</span></div><div class="pdot "><i></i><span class="plabel">출하</span></div></div></div>
+          </div>
+          <div class="prod-row " data-note="공정을 모두 마치고 품질검사가 진행 중입니다. 검사 결과가 나오면 출하로 넘어갑니다." aria-label="SO-2412-003 하우징 · H테크, 현재 품질검사 단계, 품질검사 중 · 정상">
+            <div class="prod-meta"><p class="ono">SO-2412-003</p><p class="oitem">하우징 · H테크</p><span class="ostate">품질검사 중 · 정상</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="71.43"></div><div class="prod-dots"><div class="pdot done"><i>✓</i><span class="plabel">자재수급</span></div><div class="pdot done"><i>✓</i><span class="plabel">절단</span></div><div class="pdot done"><i>✓</i><span class="plabel">가공</span></div><div class="pdot done"><i>✓</i><span class="plabel">조립</span></div><div class="pdot done"><i>✓</i><span class="plabel">도장</span></div><div class="pdot now"><i>●</i><span class="plabel">품질검사</span></div><div class="pdot "><i></i><span class="plabel">출하</span></div></div></div>
+          </div>
+          <div class="prod-row is-delay" data-note="외주 부품 입고가 늦어져 자재수급 단계에서 지연으로 표시됩니다. 외주 포함 수급 현황을 한곳에서 봅니다." aria-label="SO-2412-004 베이스 플레이트 · I플랜트, 현재 자재수급 단계, 자재수급 지연 · 외주 입고 대기">
+            <div class="prod-meta"><p class="ono">SO-2412-004</p><p class="oitem">베이스 플레이트 · I플랜트</p><span class="ostate">자재수급 지연 · 외주 입고 대기</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="0.0"></div><div class="prod-dots"><div class="pdot now delay"><i>!</i><span class="plabel">자재수급</span></div><div class="pdot "><i></i><span class="plabel">절단</span></div><div class="pdot "><i></i><span class="plabel">가공</span></div><div class="pdot "><i></i><span class="plabel">조립</span></div><div class="pdot "><i></i><span class="plabel">도장</span></div><div class="pdot "><i></i><span class="plabel">품질검사</span></div><div class="pdot "><i></i><span class="plabel">출하</span></div></div></div>
+          </div>
+          <div class="prod-row " data-note="조립을 마치고 도장 공정에서 정상 진행 중입니다." aria-label="SO-2412-005 커버 패널 · J설비, 현재 도장 단계, 도장 진행 중 · 정상">
+            <div class="prod-meta"><p class="ono">SO-2412-005</p><p class="oitem">커버 패널 · J설비</p><span class="ostate">도장 진행 중 · 정상</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="57.15"></div><div class="prod-dots"><div class="pdot done"><i>✓</i><span class="plabel">자재수급</span></div><div class="pdot done"><i>✓</i><span class="plabel">절단</span></div><div class="pdot done"><i>✓</i><span class="plabel">가공</span></div><div class="pdot done"><i>✓</i><span class="plabel">조립</span></div><div class="pdot now"><i>●</i><span class="plabel">도장</span></div><div class="pdot "><i></i><span class="plabel">품질검사</span></div><div class="pdot "><i></i><span class="plabel">출하</span></div></div></div>
+          </div>
+          <div class="prod-row is-done" data-note="품질검사를 통과해 출하까지 완료된 건입니다." aria-label="SO-2412-006 지지대 세트 · K기공, 현재 출하 단계, 출하 완료">
+            <div class="prod-meta"><p class="ono">SO-2412-006</p><p class="oitem">지지대 세트 · K기공</p><span class="ostate">출하 완료</span></div>
+            <div class="prod-track"><div class="prod-fill" data-w="85.72"></div><div class="prod-dots"><div class="pdot done"><i>✓</i><span class="plabel">자재수급</span></div><div class="pdot done"><i>✓</i><span class="plabel">절단</span></div><div class="pdot done"><i>✓</i><span class="plabel">가공</span></div><div class="pdot done"><i>✓</i><span class="plabel">조립</span></div><div class="pdot done"><i>✓</i><span class="plabel">도장</span></div><div class="pdot done"><i>✓</i><span class="plabel">품질검사</span></div><div class="pdot done"><i>✓</i><span class="plabel">출하</span></div></div></div>
           </div>
         </div>
         <div class="board-status" id="boardStatus">
-          <span class="badge">진행</span><span id="boardStatusText">작업 마커가 수주 단계에서 출발합니다.</span>
+          <span class="badge">진행</span><span id="boardStatusText">수주번호별로 현재 단계와 지연 여부를 한 화면에서 확인합니다.</span>
         </div>
-
-        <div class="chart-wrap">
-          <h4>미출하현황</h4>
-          <p class="cap">납기 구간별 미출하 건수 예시입니다. 지연 구간은 붉게 표시해 먼저 처리할 일을 분명히 보여줍니다.</p>
-          <div class="bars" id="bars">
-            <div class="bar-col"><span class="bar-val">12</span><div class="bar" data-h="38"></div><span class="bar-label">오늘</span></div>
-            <div class="bar-col"><span class="bar-val">18</span><div class="bar" data-h="56"></div><span class="bar-label">내일</span></div>
-            <div class="bar-col"><span class="bar-val">24</span><div class="bar" data-h="74"></div><span class="bar-label">2일 후</span></div>
-            <div class="bar-col"><span class="bar-val">15</span><div class="bar" data-h="47"></div><span class="bar-label">3일 후</span></div>
-            <div class="bar-col"><span class="bar-val">9</span><div class="bar" data-h="30"></div><span class="bar-label">4일 후</span></div>
-            <div class="bar-col"><span class="bar-val">31</span><div class="bar hot" data-h="96"></div><span class="bar-label">지연</span></div>
-            <div class="bar-col"><span class="bar-val">6</span><div class="bar" data-h="20"></div><span class="bar-label">보류</span></div>
-          </div>
-        </div>
+        <p class="dash-note">※ 위 현황판은 실제 구축 화면의 구성을 보여주는 예시로, 수주번호·품목·거래처명은 모두 가상 데이터입니다. 실제 고객사 데이터는 표시되지 않습니다.</p>
       </div>
     </div>
   </div>
@@ -924,18 +956,11 @@ footer a:hover{color:#fff}
     requestAnimationFrame(step);
   }
   var barsDone = false;
-  function fillBars(){
-    if (barsDone) return; barsDone = true;
-    document.querySelectorAll("#bars .bar").forEach(function(b, i){
-      setTimeout(function(){ b.style.height = b.getAttribute("data-h") + "%"; }, reduced ? 0 : i * 90);
-    });
-  }
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if (!e.isIntersecting) return;
       e.target.classList.add("in");
       e.target.querySelectorAll("[data-count]").forEach(countUp);
-      if (e.target.querySelector("#bars")) fillBars();
       if (e.target.id === "dashBoard") {
         e.target.querySelectorAll("#dashBars .bar").forEach(function(b, i){
           setTimeout(function(){ b.style.height = b.getAttribute("data-h") + "%"; }, reduced ? 0 : i * 90);
@@ -949,53 +974,43 @@ footer a:hover{color:#fff}
   }, {threshold: 0.18});
   document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
 
-  /* Subway board animation */
-  var stations = Array.prototype.slice.call(document.querySelectorAll("#stations .station"));
-  var progress = document.getElementById("subwayProgress");
-  var statusBox = document.getElementById("boardStatus");
-  var statusText = document.getElementById("boardStatusText");
-  var badge = statusBox.querySelector(".badge");
-  var steps = [
-    {i:0, badge:"진행", warn:false, text:"수주 접수 — 작업 지시가 생성되어 다음 단계로 이동합니다."},
-    {i:1, badge:"진행", warn:false, text:"구매 진행 — 자재 발주와 입고 일정이 확인되고 있습니다."},
-    {i:2, badge:"지연", warn:true,  text:"생산 단계 지연 감지 — 설비 대기로 예정보다 늦어지고 있어 붉게 표시합니다."},
-    {i:2, badge:"조치", warn:true,  text:"지연 사유를 확인하고 생산 순서를 조정해 회복 중입니다."},
-    {i:3, badge:"진행", warn:false, text:"품질 검사 — 생산이 끝나 검사가 진행되고 있습니다."},
-    {i:4, badge:"완료", warn:false, text:"출하 완료 — 전 단계가 끝나 출하 처리되었습니다."}
-  ];
-  function renderStep(s){
-    stations.forEach(function(st, idx){
-      st.classList.remove("active","done","delay");
-      st.querySelector(".state").textContent = "";
-      if (idx < s.i) { st.classList.add("done"); st.querySelector(".state").textContent = "완료"; }
-    });
-    var cur = stations[s.i];
-    cur.classList.add("active");
-    if (s.warn) { cur.classList.add("delay"); cur.querySelector(".state").textContent = "지연"; }
-    else { cur.querySelector(".state").textContent = s.i === 4 ? "완료" : "진행 중"; }
-    progress.style.width = (s.i / (stations.length - 1) * 92) + "%";
-    progress.classList.toggle("delayed", !!s.warn);
-    statusBox.classList.toggle("warn", !!s.warn);
-    badge.textContent = s.badge;
-    statusText.textContent = s.text;
-  }
-  if (reduced) {
-    renderStep(steps[2]);
-  } else {
-    var si = 0, timer = null, boardVisible = false;
-    renderStep(steps[0]);
-    function advance(){
-      si = (si + 1) % steps.length;
-      renderStep(steps[si]);
-    }
-    var bio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        boardVisible = e.isIntersecting;
-        if (boardVisible && !timer) timer = setInterval(advance, 1900);
-        if (!boardVisible && timer) { clearInterval(timer); timer = null; }
+  /* Production board: order rows, fill + spotlight cycle */
+  var prodBoard = document.getElementById("prodBoard");
+  if (prodBoard) {
+    var prodRows = Array.prototype.slice.call(prodBoard.querySelectorAll(".prod-row"));
+    var pStatusBox = document.getElementById("boardStatus");
+    var pStatusText = document.getElementById("boardStatusText");
+    var pBadge = pStatusBox.querySelector(".badge");
+    function fillProd(){
+      prodRows.forEach(function(row, i){
+        var fill = row.querySelector(".prod-fill");
+        setTimeout(function(){ fill.style.width = fill.getAttribute("data-w") + "%"; }, reduced ? 0 : i * 140);
       });
-    }, {threshold: 0.25});
-    bio.observe(document.getElementById("subway"));
+    }
+    function spot(idx){
+      prodRows.forEach(function(r, i){ r.classList.toggle("spot", i === idx); });
+      var row = prodRows[idx];
+      var delay = row.classList.contains("is-delay");
+      var done = row.classList.contains("is-done");
+      pStatusBox.classList.toggle("warn", delay);
+      pBadge.textContent = delay ? "지연" : (done ? "완료" : "진행");
+      pStatusText.textContent = row.querySelector(".ono").textContent + " — " + row.getAttribute("data-note");
+    }
+    if (reduced) {
+      fillProd();
+      spot(1);
+    } else {
+      var pi = 0, ptimer = null, prodStarted = false;
+      var pio = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) {
+            if (!prodStarted) { prodStarted = true; fillProd(); spot(0); }
+            if (!ptimer) ptimer = setInterval(function(){ pi = (pi + 1) % prodRows.length; spot(pi); }, 2600);
+          } else if (ptimer) { clearInterval(ptimer); ptimer = null; }
+        });
+      }, {threshold: 0.18});
+      pio.observe(prodBoard);
+    }
   }
 
   /* Topic preselect from CTAs (incl. 보안) */
