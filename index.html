@@ -197,6 +197,50 @@ header.scrolled .menu-btn span{background:var(--ink)}
 .service .cta-row{margin-top:22px}
 .note{font-size:14px;color:var(--muted);background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:18px}
 
+/* Security report sample */
+.sec-report{background:#f8fafc;border-top:1px solid var(--line)}
+.sec-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:#b45309;background:#fffbeb;border:1px solid #fde68a;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.report-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(5,7,13,.08)}
+.report-top{background:var(--dark);color:#fff;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.report-top .r-tag{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--accent2);text-transform:uppercase}
+.report-top h3{font-size:clamp(24px,3.4vw,36px);margin:12px 0 10px}
+.report-top p{color:rgba(255,255,255,.68);font-size:15.5px}
+.score-box{border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:24px;background:rgba(255,255,255,.04);text-align:center}
+.score-box .score{font-size:clamp(52px,7vw,76px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.score-box .score small{font-size:.32em;color:rgba(255,255,255,.55);font-weight:700}
+.score-box .grade{display:inline-block;margin-top:12px;font-weight:800;color:#fca5a5;border:1px solid rgba(252,165,165,.5);padding:5px 16px;border-radius:999px;font-size:14px}
+.sev-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.sev{border-radius:12px;padding:14px 10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+.sev b{display:block;font-size:24px;line-height:1.2}
+.sev span{font-size:13px;font-weight:700;color:rgba(255,255,255,.6)}
+.sev.high b{color:#fca5a5}.sev.mid b{color:#fcd34d}.sev.low b{color:#93c5fd}
+.report-body{padding:clamp(26px,4vw,44px)}
+.report-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.report-body h4{font-size:19px;margin-bottom:14px}
+.find-list{list-style:none}
+.find-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.find-list li:first-child{border-top:0;padding-top:2px}
+.sev-chip{flex:none;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;margin-top:2px}
+.sev-chip.high{color:#991b1b;background:#fef2f2;border:1px solid #fecaca}
+.sev-chip.mid{color:#92400e;background:#fffbeb;border:1px solid #fde68a}
+.sev-chip.low{color:#1e40af;background:#eff6ff;border:1px solid #bfdbfe}
+.find-list small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.roadmap{display:grid;gap:14px}
+.road{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#f8fafc}
+.road b{color:var(--accent);font-size:14px;letter-spacing:.06em}
+.road p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.recheck{margin-top:20px;border:1px dashed rgba(37,99,235,.45);border-radius:14px;padding:18px 20px;background:#eff6ff;font-size:15px}
+.recheck b{color:var(--accent)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.flow-step{border-top:3px solid var(--line);padding-top:20px}
+.flow-step .no{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.14em}
+.flow-step h4{font-size:19px;margin:8px 0}
+.flow-step p{color:var(--muted);font-size:14.5px}
+.sec-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:40px}
+.sec-cta p{color:var(--muted);font-size:14.5px}
+@media(max-width:900px){.report-top,.report-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}.sev-row{gap:8px}}
+
 /* Bridge */
 .bridge{background:var(--dark);color:#fff}
 .bridge .section-head p{color:rgba(255,255,255,.65)}
@@ -645,7 +689,7 @@ footer a:hover{color:#fff}
       <div>
         <h3>보안 취약점 분석·평가</h3>
         <p class="lead">민간 기업과 레거시 시스템을 대상으로 보안 취약점을 분석·평가합니다. 외부 연결 지점과 시스템 전환 전후를 점검하고, 개선방안과 검증까지 함께 제시합니다.</p>
-        <div class="cta-row"><a class="btn btn-outline" href="#contact" data-topic="보안 취약점 분석·평가">보안 점검 문의</a></div>
+        <div class="cta-row"><a class="btn btn-outline" href="#contact" data-topic="보안 취약점 분석·평가">보안 점검 문의</a> <a class="btn btn-outline" href="#security-report">샘플 리포트 보기</a></div>
       </div>
       <div>
         <ul>
@@ -672,6 +716,73 @@ footer a:hover{color:#fff}
         <li>단체·기관 대상 맞춤 강의 설계</li>
       </ul>
     </article>
+  </div>
+</section>
+
+<!-- SECURITY REPORT SAMPLE -->
+<section class="section sec-report" id="security-report">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Security Report</p>
+      <h2>보안 진단, 결과물은<br>이렇게 나옵니다</h2>
+      <p>점검 항목을 나열하는 데서 끝나지 않습니다. 경영진이 한눈에 보는 요약부터 심각도별 발견 항목, 기간별 조치 로드맵, 재점검 비교까지 한 권의 리포트로 드립니다.</p>
+    </div>
+
+    <div class="report-card reveal" aria-label="보안 취약점 진단 샘플 리포트 미리보기, 가상 데이터">
+      <div class="report-top">
+        <div>
+          <span class="sec-badge">샘플 리포트 · 가상 데이터</span>
+          <p class="r-tag">경영진 요약 — (주)가상제조 (샘플)</p>
+          <h3>데이터베이스와 원격접속이<br>인터넷에 그대로 열려 있습니다</h3>
+          <p>다행히 세 가지 모두 장비 교체 없이 설정 변경만으로 막을 수 있습니다. 가장 먼저 고칠 것은 데이터베이스 포트 외부 차단, 원격데스크톱 VPN 이동, FTP를 SFTP로 교체하는 일입니다.</p>
+        </div>
+        <div class="score-box">
+          <div class="score">42<small> / 100점</small></div>
+          <span class="grade">등급 D · 조치 시급</span>
+          <div class="sev-row">
+            <div class="sev high"><b>3건</b><span>심각도 상</span></div>
+            <div class="sev mid"><b>4건</b><span>심각도 중</span></div>
+            <div class="sev low"><b>3건</b><span>심각도 하</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="report-body">
+        <div class="report-grid">
+          <div>
+            <h4>발견 항목 한눈에 보기</h4>
+            <ul class="find-list">
+              <li><span class="sev-chip high">상</span><div>데이터베이스 포트 외부 노출<small>비밀번호 대입 공격으로 생산·거래 데이터 유출 위험 · 조치: 방화벽 차단, 설정 변경 30분</small></div></li>
+              <li><span class="sev-chip high">상</span><div>원격데스크톱 인터넷 직접 노출<small>자동화 비밀번호 공격의 1순위 표적 · 조치: VPN 뒤로 이동</small></div></li>
+              <li><span class="sev-chip high">상</span><div>FTP 평문 전송 사용<small>계정과 도면 파일이 암호화 없이 오감 · 조치: SFTP 전환</small></div></li>
+              <li><span class="sev-chip mid">중</span><div>SSL 인증서 만료 임박 · 관리자 페이지 외부 접근<small>거래처 신뢰와 관리자 계정 탈취 위험 · 조치: 갱신·IP 제한</small></div></li>
+              <li><span class="sev-chip mid">중</span><div>메일 사칭 방지(DMARC) 미설정<small>회사 도메인 사칭 메일로 입금 사기 악용 가능 · 조치: DNS 설정</small></div></li>
+              <li><span class="sev-chip low">하</span><div>버전 정보 노출 · 쿠키 보안 속성 · 도메인 만료 임박<small>설정 추가로 바로 정리되는 항목들</small></div></li>
+            </ul>
+          </div>
+          <div>
+            <h4>조치 로드맵 예시</h4>
+            <div class="roadmap">
+              <div class="road"><b>7일 안에</b><p>DB 포트 외부 차단 · 관리자 페이지 IP 제한 · SSL 인증서 갱신 · 도메인 연장</p></div>
+              <div class="road"><b>30일 안에</b><p>원격접속 VPN 전환 · FTP → SFTP 전환 · DMARC 단계적 강화 · 보안 헤더·쿠키 설정</p></div>
+              <div class="road"><b>이후 과제</b><p>내부 서버 정밀 점검 · 백업·복구 훈련 · 분기 정기 재점검</p></div>
+            </div>
+            <div class="recheck"><b>재점검 비교</b> — 조치 후 다시 점검하면 해결된 항목과 남은 항목을 대조해 보여드립니다. 샘플 기준 10건 중 7건 해결, 점수 <b>42점 → 71점 (D → B)</b>.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow reveal" aria-label="보안 진단 의뢰 흐름">
+      <div class="flow-step"><p class="no">STEP 1</p><h4>동의 · 범위 확인</h4><p>점검 대상과 범위를 먼저 합의합니다. 동의 없이 점검하지 않습니다.</p></div>
+      <div class="flow-step"><p class="no">STEP 2</p><h4>비침투 진단</h4><p>외부에서 확인 가능한 노출과 설정을 비침투 방식으로 점검합니다.</p></div>
+      <div class="flow-step"><p class="no">STEP 3</p><h4>리포트 · 조치 안내</h4><p>증거, 영향, 조치 방법과 소요까지 항목별로 정리해 드립니다.</p></div>
+      <div class="flow-step"><p class="no">STEP 4</p><h4>재점검 비교</h4><p>조치 후 다시 점검해 해결 여부와 점수 변화를 비교해 확인합니다.</p></div>
+    </div>
+
+    <div class="sec-cta reveal">
+      <a class="btn btn-primary" href="#contact" data-topic="보안 취약점 분석·평가">보안 진단 상담하기</a>
+      <p>위 수치는 형식 이해를 돕기 위한 가상 샘플입니다. 실제 리포트는 의뢰 업체의 점검 결과로 채워집니다.</p>
+    </div>
   </div>
 </section>
 
