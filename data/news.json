@@ -1,36 +1,35 @@
 {
-  "updated_at": "2026-12-12T21:58:21.727458+00:00",
+  "updated_at": "2026-12-14T01:46:23.445313+00:00",
   "items": [
     {
-      "id": "7404d529f61c",
-      "title": "[인공지능 줌인] AI가 허문 해킹의 문턱…기업 넘어 고액 자산가 노린다",
-      "date": "2026-12-12T20:53:17+00:00",
-      "category": "보안",
-      "summary": "AI가 해킹의 문턱을 낮추면서, 공격 대상이 기업을 넘어 고액 자산가까지 넓어지고 있다는 보도입니다.\n공격이 쉬워진 만큼, 방어 수준이 낮은 조직일수록 평소 보안 관리의 중요성이 커지고 있습니다.",
+      "id": "9582de4c45b3",
+      "title": "울산 제조업 AI 입힌다… 산업 인공지능 전환 실행계획 마련",
+      "date": "2026-12-14T00:49:42+00:00",
+      "category": "AX·제조",
+      "summary": "울산 제조업에 AI를 접목하기 위한 산업 인공지능 전환 실행계획이 마련됐다는 보도입니다.\n지역 제조업의 AX가 개별 기업의 실험을 넘어 정책 실행 단계로 옮겨가고 있음을 보여줍니다.",
       "tags": [
-        "AI 해킹",
-        "보안 점검",
-        "취약점 관리"
+        "제조 AX",
+        "산업 AI",
+        "전환 실행계획"
       ],
-      "perspective": "AI로 공격이 쉬워진 시대에는 레거시 시스템도 예외가 아닙니다. 외부에 열린 연결 지점부터 취약점 점검과 패치, 계정 관리를 평소 운영에 넣어 두어야 사고 비용을 줄일 수 있습니다.",
-      "source": "위키리크스한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3VTJRbklXMjdTLWVrLThsbzVIV3ZCdDU0dU1OOFZNMFJrbVVkN05ENkZpaVlKVURRTGFVVWpHNUFqMTlDWUJfNVVGZ1RRS2VncXdtSEtzUmNPQnhZZFJLM1NJaDJWUFBkQUhrcVRhbUo?oc=5"
+      "perspective": "제조 AX는 새 시스템을 한 번에 갈아엎는 일이 아닙니다. 기존 ERP·생산 데이터부터 정리하고, 현장 업무 흐름에 맞춰 단계적으로 AI를 붙이는 설계가 먼저입니다.",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HRkRhNVhoRUlVRU1EZTNteUt2aW4yV1FEdVdXeDI5SmtzNHBaU0FpaFBTSkxOd1NnM3E0NXlRcEszejhXZE95bWtuVGVFMFAyOEZjeENYblM2Q1VfWkJ3RA?oc=5"
     },
     {
-      "id": "e60f5c268392",
-      "title": "코히어 “스마트팩토리 넘어 지능형 제조기업으로”...소버린 AI·산업 특화 에이전트 제시",
-      "date": "2026-12-11T01:29:54+00:00",
-      "category": "AX·제조",
-      "summary": "코히어가 스마트팩토리를 넘어 지능형 제조기업으로의 전환을 내세우며, 소버린 AI와 산업 특화 에이전트를 제시했다는 보도입니다.\n제조 현장의 AI 활용이 설비 자동화를 넘어 데이터와 업무 전반의 지능화로 넓어지는 흐름을 보여줍니다.",
+      "id": "4316a5f98515",
+      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+      "date": "2026-12-12T17:00:35+00:00",
+      "category": "보안",
+      "summary": "언론중재위원회 전자신청시스템이 해킹당해 OS 취약점을 악용해 DB에 접근한 정황이 보도됐습니다.\n운영체제 취약점이 실제 데이터 접근으로 이어질 수 있음을 보여주는 사례입니다.",
       "tags": [
-        "스마트팩토리",
-        "제조 AI",
-        "소버린 AI",
-        "산업 특화 에이전트"
+        "보안 사고",
+        "OS 취약점",
+        "DB 접근"
       ],
-      "perspective": "제조 AX의 방향은 데이터 주권을 지키면서 현장 업무에 맞는 에이전트를 붙이는 쪽으로 움직이고 있습니다. 기존 ERP와 생산 데이터를 먼저 정리해 두어야 이런 전환도 단계적으로 현실화할 수 있습니다.",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sRzNXVzVodXpfaXVRcHRsSU9ickRINUh2d1dDNmc1Wm1hT0dLSE1tdVRlNmkwSVI5bWxoemRXbDFSTW5lUTAyRS0xTUdWQQ?oc=5"
+      "perspective": "레거시 서버를 오래 운영할수록 OS 패치, 외부 접속 지점, DB 접근 권한을 정기적으로 점검해야 합니다. 취약점 점검은 사고 뒤 대응이 아니라 평소 운영 절차에 넣어야 합니다.",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJEMHc2ZTdoei1GbWN3eUllcGktbTFQTWdrc3lZSGJpbTV3TWx5ZWY1QkU0allwNTl6czhjcEgwTFo1UnR6NGtOY0otRk1rMUkySFdTMXpfLVp0UjFFbDBac3JyQW1WSnFmTw?oc=5"
     }
   ]
 }
