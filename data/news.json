@@ -1,35 +1,37 @@
 {
-  "updated_at": "2026-12-14T21:57:53.322800+00:00",
+  "updated_at": "2026-12-15T21:58:15.553205+00:00",
   "items": [
     {
-      "id": "3302b8620f65",
-      "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹…\"MS 취약점 악용\"",
-      "date": "2026-12-14T19:19:33+00:00",
-      "category": "보안",
-      "summary": "NASA와 미국 에너지부 등 80여 곳이 MS 취약점을 악용한 AI 해킹 피해를 입었다는 보도입니다.\n널리 쓰이는 MS 환경의 취약점이 대규모 침해로 이어질 수 있음을 보여줍니다.",
+      "id": "db28b74ce4be",
+      "title": "실증산단·로봇 특화단지...지자체 제조업 AI 전환 주도",
+      "date": "2026-12-15T09:32:19+00:00",
+      "category": "AX·제조",
+      "summary": "지방자치단체가 실증산단과 로봇 특화단지를 앞세워 제조업의 AI 전환을 주도하고 있다는 보도입니다.\n제조 현장의 AI 도입이 개별 기업의 시도를 넘어 지역 산업 정책의 흐름으로 넓어지고 있음을 보여줍니다.",
       "tags": [
-        "AI 해킹",
-        "MS 취약점",
-        "보안 사고"
+        "제조 AI 전환",
+        "실증산단",
+        "로봇 특화단지",
+        "지자체 정책"
       ],
-      "perspective": "오래 운영해 온 MS 서버일수록 패치 적용 여부와 외부 접속 지점을 먼저 확인해야 합니다. 취약점 점검을 사고 뒤 대응이 아닌 평소 운영 절차로 두는 것이 중요합니다.",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWmcycGtKQ254TU1xXzJvSmdwSmp4dkFodkdrc3hrZ3B4Qzd5emFsdnNHNTZRSWFqRXhuVkwzM0F1dllkVkkyQ25nYVVZSFdFQXQ3MFpCbDBBaknSAWBBVV95cUxORGZJVlBRM1ZSMGl2cHBqMTRfTnZLMUVvenlNdUFoeGk3MTVSdDg1ZmhkeWpPLS1aaXpveEVycldvdU1lZ2d5UmpKaW9rUXVWSWdlcURXbm9yM2hXNW4wR1I?oc=5"
+      "perspective": "제조기업이 이런 정책 흐름을 활용하려면 먼저 기존 시스템과 현장 데이터가 어디까지 정리돼 있는지 확인해야 합니다. 레거시 시스템을 단계적으로 전환해 두어야 실증·지원 사업과 실제 업무 개선으로 연결하기 쉽습니다.",
+      "source": "포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83QnhOZDh3UFVScXE2V1BqbGFhWXFkYXdFRzFlN1RqUkVLWWhVTzR0Z2hQTDg0MzhWSWNxSVZMOUEtRFd3d3cwWVZPSzN4eFBXMmN6dFRRVHFEV0ZYekswWkFJa2c?oc=5"
     },
     {
-      "id": "f7700630d8f8",
-      "title": "LG엔솔 공장 셧다운에 보안 중요성 부각…산업계 전문인력 확보 나서",
-      "date": "2026-12-14T07:50:32+00:00",
+      "id": "3f19603f0611",
+      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려",
+      "date": "2026-12-15T01:42:25+00:00",
       "category": "보안",
-      "summary": "LG엔솔 공장 셧다운을 계기로 산업계에서 보안의 중요성이 부각되고, 전문인력 확보에 나서고 있다는 보도입니다.\n보안 문제가 공장 가동 중단으로까지 이어질 수 있음을 보여주는 사례입니다.",
+      "summary": "비트 개발 서버 해킹 과정에서 클로드 코드·코덱스 같은 AI 코딩 도구의 인증정보까지 표적이 됐다는 보도입니다.\nAI 도구를 업무에 도입할수록 개발 환경과 계정 정보가 새로운 공격 지점이 될 수 있음을 보여줍니다.",
       "tags": [
-        "제조 보안",
-        "공장 셧다운",
-        "보안 인력"
+        "개발 서버 해킹",
+        "AI 코딩 도구",
+        "인증정보",
+        "보안 점검"
       ],
-      "perspective": "제조 현장에서는 보안 사고가 곧 생산 중단과 납기 문제로 번집니다. 생산 시스템과 사무 시스템의 연결 지점, 계정·접근 권한부터 점검해 두어야 합니다.",
-      "source": "더트래커",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByb05McFBXbmFmajhUbjc1ZnA0ZXRzUjc1UHJHaXBmV2dXZ2c5OEZtMkVUdTBLclVPR21UOG9oQXJYUnVSS25SZ2w3N1FieGd0ODdQaTZ2RjU?oc=5"
+      "perspective": "오래 운영해 온 개발·업무 서버에 AI 도구를 붙일 때는 계정 분리, 인증정보 보관 위치, 외부 접속 지점을 함께 점검해야 합니다. AX 전환과 보안 점검을 따로 보지 않는 것이 중요합니다.",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbDFISGUzWWtXOVBQSy1JRDc0NlhTQ3ZtdTRKRERSVzB1QWxLVVBhUFZJazZqUXFqVWlkYzk1OFFsVFBsN2RsWmNMYzEzZ2QyZFJWZk1RUHN2OXdWcml5cmpfOGE0aFdzTXN6Zw?oc=5"
     }
   ]
 }
