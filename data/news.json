@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-14T01:46:23.445313+00:00",
+  "updated_at": "2026-12-14T21:57:53.322800+00:00",
   "items": [
     {
-      "id": "9582de4c45b3",
-      "title": "울산 제조업 AI 입힌다… 산업 인공지능 전환 실행계획 마련",
-      "date": "2026-12-14T00:49:42+00:00",
-      "category": "AX·제조",
-      "summary": "울산 제조업에 AI를 접목하기 위한 산업 인공지능 전환 실행계획이 마련됐다는 보도입니다.\n지역 제조업의 AX가 개별 기업의 실험을 넘어 정책 실행 단계로 옮겨가고 있음을 보여줍니다.",
+      "id": "3302b8620f65",
+      "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹…\"MS 취약점 악용\"",
+      "date": "2026-12-14T19:19:33+00:00",
+      "category": "보안",
+      "summary": "NASA와 미국 에너지부 등 80여 곳이 MS 취약점을 악용한 AI 해킹 피해를 입었다는 보도입니다.\n널리 쓰이는 MS 환경의 취약점이 대규모 침해로 이어질 수 있음을 보여줍니다.",
       "tags": [
-        "제조 AX",
-        "산업 AI",
-        "전환 실행계획"
+        "AI 해킹",
+        "MS 취약점",
+        "보안 사고"
       ],
-      "perspective": "제조 AX는 새 시스템을 한 번에 갈아엎는 일이 아닙니다. 기존 ERP·생산 데이터부터 정리하고, 현장 업무 흐름에 맞춰 단계적으로 AI를 붙이는 설계가 먼저입니다.",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HRkRhNVhoRUlVRU1EZTNteUt2aW4yV1FEdVdXeDI5SmtzNHBaU0FpaFBTSkxOd1NnM3E0NXlRcEszejhXZE95bWtuVGVFMFAyOEZjeENYblM2Q1VfWkJ3RA?oc=5"
+      "perspective": "오래 운영해 온 MS 서버일수록 패치 적용 여부와 외부 접속 지점을 먼저 확인해야 합니다. 취약점 점검을 사고 뒤 대응이 아닌 평소 운영 절차로 두는 것이 중요합니다.",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWmcycGtKQ254TU1xXzJvSmdwSmp4dkFodkdrc3hrZ3B4Qzd5emFsdnNHNTZRSWFqRXhuVkwzM0F1dllkVkkyQ25nYVVZSFdFQXQ3MFpCbDBBaknSAWBBVV95cUxORGZJVlBRM1ZSMGl2cHBqMTRfTnZLMUVvenlNdUFoeGk3MTVSdDg1ZmhkeWpPLS1aaXpveEVycldvdU1lZ2d5UmpKaW9rUXVWSWdlcURXbm9yM2hXNW4wR1I?oc=5"
     },
     {
-      "id": "4316a5f98515",
-      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
-      "date": "2026-12-12T17:00:35+00:00",
+      "id": "f7700630d8f8",
+      "title": "LG엔솔 공장 셧다운에 보안 중요성 부각…산업계 전문인력 확보 나서",
+      "date": "2026-12-14T07:50:32+00:00",
       "category": "보안",
-      "summary": "언론중재위원회 전자신청시스템이 해킹당해 OS 취약점을 악용해 DB에 접근한 정황이 보도됐습니다.\n운영체제 취약점이 실제 데이터 접근으로 이어질 수 있음을 보여주는 사례입니다.",
+      "summary": "LG엔솔 공장 셧다운을 계기로 산업계에서 보안의 중요성이 부각되고, 전문인력 확보에 나서고 있다는 보도입니다.\n보안 문제가 공장 가동 중단으로까지 이어질 수 있음을 보여주는 사례입니다.",
       "tags": [
-        "보안 사고",
-        "OS 취약점",
-        "DB 접근"
+        "제조 보안",
+        "공장 셧다운",
+        "보안 인력"
       ],
-      "perspective": "레거시 서버를 오래 운영할수록 OS 패치, 외부 접속 지점, DB 접근 권한을 정기적으로 점검해야 합니다. 취약점 점검은 사고 뒤 대응이 아니라 평소 운영 절차에 넣어야 합니다.",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJEMHc2ZTdoei1GbWN3eUllcGktbTFQTWdrc3lZSGJpbTV3TWx5ZWY1QkU0allwNTl6czhjcEgwTFo1UnR6NGtOY0otRk1rMUkySFdTMXpfLVp0UjFFbDBac3JyQW1WSnFmTw?oc=5"
+      "perspective": "제조 현장에서는 보안 사고가 곧 생산 중단과 납기 문제로 번집니다. 생산 시스템과 사무 시스템의 연결 지점, 계정·접근 권한부터 점검해 두어야 합니다.",
+      "source": "더트래커",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByb05McFBXbmFmajhUbjc1ZnA0ZXRzUjc1UHJHaXBmV2dXZ2c5OEZtMkVUdTBLclVPR21UOG9oQXJYUnVSS25SZ2w3N1FieGd0ODdQaTZ2RjU?oc=5"
     }
   ]
 }
