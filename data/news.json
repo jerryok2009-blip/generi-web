@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-15T21:58:15.553205+00:00",
+  "updated_at": "2026-12-16T21:58:49.044591+00:00",
   "items": [
     {
-      "id": "db28b74ce4be",
-      "title": "실증산단·로봇 특화단지...지자체 제조업 AI 전환 주도",
-      "date": "2026-12-15T09:32:19+00:00",
-      "category": "AX·제조",
-      "summary": "지방자치단체가 실증산단과 로봇 특화단지를 앞세워 제조업의 AI 전환을 주도하고 있다는 보도입니다.\n제조 현장의 AI 도입이 개별 기업의 시도를 넘어 지역 산업 정책의 흐름으로 넓어지고 있음을 보여줍니다.",
+      "id": "a3c91667bc83",
+      "title": "인천, 글로벌 AI 허브 유치에 산·학·연·관 역량 결집",
+      "date": "2026-12-16T20:08:28+00:00",
+      "category": "AI",
+      "summary": "인천이 글로벌 AI 허브 유치를 위해 산업계·학계·연구기관·지자체 역량을 모으고 있다는 보도입니다.\nAI 도입이 개별 기업의 선택을 넘어 지역 산업 정책과 지원 체계의 문제로 넓어지고 있음을 보여줍니다.",
       "tags": [
-        "제조 AI 전환",
-        "실증산단",
-        "로봇 특화단지",
-        "지자체 정책"
+        "AI 허브",
+        "인천",
+        "산학연관",
+        "AI 정책"
       ],
-      "perspective": "제조기업이 이런 정책 흐름을 활용하려면 먼저 기존 시스템과 현장 데이터가 어디까지 정리돼 있는지 확인해야 합니다. 레거시 시스템을 단계적으로 전환해 두어야 실증·지원 사업과 실제 업무 개선으로 연결하기 쉽습니다.",
-      "source": "포쓰저널",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83QnhOZDh3UFVScXE2V1BqbGFhWXFkYXdFRzFlN1RqUkVLWWhVTzR0Z2hQTDg0MzhWSWNxSVZMOUEtRFd3d3cwWVZPSzN4eFBXMmN6dFRRVHFEV0ZYekswWkFJa2c?oc=5"
+      "perspective": "제조기업이 이런 정책 흐름을 활용하려면 먼저 현장 데이터와 기존 시스템이 어디까지 정리돼 있는지 확인해야 합니다. 레거시 시스템을 단계적으로 전환해 두어야 지원 사업이 실제 업무 개선으로 이어지기 쉽습니다.",
+      "source": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNUd1WUVyWUNybjBaVXpVVjVTNEYtWVlWYkhFcVJwS1kybk1pX1lHTmpBT3JPaUVCWHpQaDZzQzZLbjI4Y3prTGZDalp6YVdidlBRNVZMakxvU2F3aVNsRTNJd1dXZzFUVVRPUjVhTQ?oc=5"
     },
     {
-      "id": "3f19603f0611",
-      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려",
-      "date": "2026-12-15T01:42:25+00:00",
+      "id": "4bcfa7972a82",
+      "title": "트렌드마이크로, 5만 개 자산 점검에도 서버 1대 뚫려…NemesIIS에 계정 털렸다",
+      "date": "2026-12-16T13:02:00+00:00",
       "category": "보안",
-      "summary": "비트 개발 서버 해킹 과정에서 클로드 코드·코덱스 같은 AI 코딩 도구의 인증정보까지 표적이 됐다는 보도입니다.\nAI 도구를 업무에 도입할수록 개발 환경과 계정 정보가 새로운 공격 지점이 될 수 있음을 보여줍니다.",
+      "summary": "보안 기업 트렌드마이크로가 5만 개 자산을 점검하는 과정에서도 서버 1대가 침해돼 계정 정보가 유출됐다는 보도입니다.\n점검 범위가 넓어도 놓친 서버 하나가 사고로 이어질 수 있음을 보여줍니다.",
       "tags": [
-        "개발 서버 해킹",
-        "AI 코딩 도구",
-        "인증정보",
-        "보안 점검"
+        "서버 침해",
+        "계정 유출",
+        "보안 점검",
+        "자산 관리"
       ],
-      "perspective": "오래 운영해 온 개발·업무 서버에 AI 도구를 붙일 때는 계정 분리, 인증정보 보관 위치, 외부 접속 지점을 함께 점검해야 합니다. AX 전환과 보안 점검을 따로 보지 않는 것이 중요합니다.",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbDFISGUzWWtXOVBQSy1JRDc0NlhTQ3ZtdTRKRERSVzB1QWxLVVBhUFZJazZqUXFqVWlkYzk1OFFsVFBsN2RsWmNMYzEzZ2QyZFJWZk1RUHN2OXdWcml5cmpfOGE0aFdzTXN6Zw?oc=5"
+      "perspective": "오래 운영해 온 업무 서버는 외부 접속 지점, 계정 분리, 인증정보 보관 위치를 정기적으로 점검해야 합니다. AX 전환을 할 때도 보안 점검을 함께 설계하는 것이 중요합니다.",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rempYanR3cHV4X3ctaFVzU1J0NDdpNi1oWDRSQXpMWWQyTzZsSFpiU21yenhYanl0ZkV5RGhEc3lMdHBidzZuR2VSZk8xT2Zsb3lrMVJ3?oc=5"
     }
   ]
 }
