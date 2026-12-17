@@ -1,37 +1,36 @@
 {
-  "updated_at": "2026-12-16T21:58:49.044591+00:00",
+  "updated_at": "2026-12-17T22:00:09.359401+00:00",
   "items": [
     {
-      "id": "a3c91667bc83",
-      "title": "인천, 글로벌 AI 허브 유치에 산·학·연·관 역량 결집",
-      "date": "2026-12-16T20:08:28+00:00",
-      "category": "AI",
-      "summary": "인천이 글로벌 AI 허브 유치를 위해 산업계·학계·연구기관·지자체 역량을 모으고 있다는 보도입니다.\nAI 도입이 개별 기업의 선택을 넘어 지역 산업 정책과 지원 체계의 문제로 넓어지고 있음을 보여줍니다.",
+      "id": "5052d7881839",
+      "title": "현대오토에버, 삼성SDS 출신 신계영 대표 영입…그룹 AX 가속화",
+      "date": "2026-12-17T12:43:50+00:00",
+      "category": "AX·제조",
+      "summary": "현대오토에버가 삼성SDS 출신 신계영 대표를 영입해 그룹 AX(인공지능 전환)를 가속화한다는 보도입니다.\n대기업 제조 그룹이 AX를 경영 과제로 앞세우고 있음을 보여줍니다.",
       "tags": [
-        "AI 허브",
-        "인천",
-        "산학연관",
-        "AI 정책"
+        "AX",
+        "제조",
+        "현대오토에버"
       ],
-      "perspective": "제조기업이 이런 정책 흐름을 활용하려면 먼저 현장 데이터와 기존 시스템이 어디까지 정리돼 있는지 확인해야 합니다. 레거시 시스템을 단계적으로 전환해 두어야 지원 사업이 실제 업무 개선으로 이어지기 쉽습니다.",
-      "source": "기호일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNUd1WUVyWUNybjBaVXpVVjVTNEYtWVlWYkhFcVJwS1kybk1pX1lHTmpBT3JPaUVCWHpQaDZzQzZLbjI4Y3prTGZDalp6YVdidlBRNVZMakxvU2F3aVNsRTNJd1dXZzFUVVRPUjVhTQ?oc=5"
+      "perspective": "제조기업의 AX는 기존 시스템을 한 번에 버리는 일이 아닙니다. 현장 데이터와 업무 흐름을 먼저 정리하고, 레거시 시스템을 단계적으로 전환해야 실제 성과로 이어집니다.",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QVIzakpMZlhCY0gza0h0RmxsSU1kaHlUNU84eVFUSUNsSWVEMEw4V21zWkszdzh0RjRWWXE2WFM0bHBlTFlfSWtxZU1FR2JVWVozbnUzUXdCdFpyTDhZU1NJc2U?oc=5"
     },
     {
-      "id": "4bcfa7972a82",
-      "title": "트렌드마이크로, 5만 개 자산 점검에도 서버 1대 뚫려…NemesIIS에 계정 털렸다",
-      "date": "2026-12-16T13:02:00+00:00",
+      "id": "e3d5b84ee94c",
+      "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+      "date": "2026-12-17T14:32:40+00:00",
       "category": "보안",
-      "summary": "보안 기업 트렌드마이크로가 5만 개 자산을 점검하는 과정에서도 서버 1대가 침해돼 계정 정보가 유출됐다는 보도입니다.\n점검 범위가 넓어도 놓친 서버 하나가 사고로 이어질 수 있음을 보여줍니다.",
+      "summary": "포티넷 포티웹(FortiWeb)의 인증 우회 취약점이 실제로 악용돼 관리자 계정 생성과 인증정보 탈취로 이어지고 있다는 보도입니다.\n외부에 노출된 웹 보안 장비 자체가 공격 통로가 될 수 있음을 보여줍니다.",
       "tags": [
-        "서버 침해",
-        "계정 유출",
-        "보안 점검",
-        "자산 관리"
+        "취약점",
+        "인증 우회",
+        "포티웹",
+        "패치"
       ],
-      "perspective": "오래 운영해 온 업무 서버는 외부 접속 지점, 계정 분리, 인증정보 보관 위치를 정기적으로 점검해야 합니다. AX 전환을 할 때도 보안 점검을 함께 설계하는 것이 중요합니다.",
-      "source": "위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rempYanR3cHV4X3ctaFVzU1J0NDdpNi1oWDRSQXpMWWQyTzZsSFpiU21yenhYanl0ZkV5RGhEc3lMdHBidzZuR2VSZk8xT2Zsb3lrMVJ3?oc=5"
+      "perspective": "오래 운영해 온 서버와 보안 장비는 패치 적용 여부와 관리자 계정 상태를 정기적으로 점검해야 합니다. AX 전환을 추진할 때도 보안 점검을 함께 설계하는 것이 중요합니다.",
+      "source": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMENMNFVsM3dVSFY2OWxmWk5HcWhtc3JuLVVGNTRpVEh0RTBDeEY0emt6eE84eUZlVXJobFVwMGtDT0o3WS1sX0NlYUdYZy15NklqNFE0LWZjYkdlc3NONW1HbmZZLVRBTVloeQ?oc=5"
     }
   ]
 }
