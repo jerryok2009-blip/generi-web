@@ -1,36 +1,35 @@
 {
-  "updated_at": "2026-12-17T22:00:09.359401+00:00",
+  "updated_at": "2026-12-18T21:58:33.847039+00:00",
   "items": [
     {
-      "id": "5052d7881839",
-      "title": "현대오토에버, 삼성SDS 출신 신계영 대표 영입…그룹 AX 가속화",
-      "date": "2026-12-17T12:43:50+00:00",
-      "category": "AX·제조",
-      "summary": "현대오토에버가 삼성SDS 출신 신계영 대표를 영입해 그룹 AX(인공지능 전환)를 가속화한다는 보도입니다.\n대기업 제조 그룹이 AX를 경영 과제로 앞세우고 있음을 보여줍니다.",
+      "id": "919cde2c46e6",
+      "title": "AI 해킹에 AI로 맞선다…정부, 국가 사이버 방어체계 대전환",
+      "date": "2026-12-18T09:44:59+00:00",
+      "category": "보안",
+      "summary": "AI를 활용한 해킹에 AI로 맞서기 위해 정부가 국가 사이버 방어체계를 크게 전환한다는 보도입니다.\n자세한 내용은 원문에서 확인할 수 있습니다.",
       "tags": [
-        "AX",
-        "제조",
-        "현대오토에버"
+        "AI",
+        "보안",
+        "사이버 방어"
       ],
-      "perspective": "제조기업의 AX는 기존 시스템을 한 번에 버리는 일이 아닙니다. 현장 데이터와 업무 흐름을 먼저 정리하고, 레거시 시스템을 단계적으로 전환해야 실제 성과로 이어집니다.",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QVIzakpMZlhCY0gza0h0RmxsSU1kaHlUNU84eVFUSUNsSWVEMEw4V21zWkszdzh0RjRWWXE2WFM0bHBlTFlfSWtxZU1FR2JVWVozbnUzUXdCdFpyTDhZU1NJc2U?oc=5"
+      "perspective": "제조·레거시 시스템을 운영하는 기업도 예외가 아닙니다. 외부에 노출된 서버와 계정을 정기적으로 점검하고, 취약점 패치를 평소 운영 절차에 넣어 두는 것이 사고 비용을 줄이는 첫걸음입니다.",
+      "source": "공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaWFdCdVNma3Btbk9ualZHXzNjWlJJcmtxbnRROHlPdG9lVkVscEhiU0xYbkROYk9QaU5wc1BpRXNINHNzci1VYXJnQVBHT2tBR3ZQNFlBeDNuVTBqMHgzSVJpcDRIM3dB?oc=5"
     },
     {
-      "id": "e3d5b84ee94c",
-      "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
-      "date": "2026-12-17T14:32:40+00:00",
-      "category": "보안",
-      "summary": "포티넷 포티웹(FortiWeb)의 인증 우회 취약점이 실제로 악용돼 관리자 계정 생성과 인증정보 탈취로 이어지고 있다는 보도입니다.\n외부에 노출된 웹 보안 장비 자체가 공격 통로가 될 수 있음을 보여줍니다.",
+      "id": "b2d94af7f427",
+      "title": "제조강국 韓, 새 도약 기회…519조원 규모 스마트팩토리 시장 뜬다",
+      "date": "2026-12-16T20:01:04+00:00",
+      "category": "AX·제조",
+      "summary": "519조원 규모의 스마트팩토리 시장이 열리며 제조 강국인 한국에 새 도약 기회가 생긴다는 보도입니다.\n제조 현장의 디지털·AI 전환 수요가 커지고 있음을 보여줍니다.",
       "tags": [
-        "취약점",
-        "인증 우회",
-        "포티웹",
-        "패치"
+        "스마트팩토리",
+        "제조",
+        "AX"
       ],
-      "perspective": "오래 운영해 온 서버와 보안 장비는 패치 적용 여부와 관리자 계정 상태를 정기적으로 점검해야 합니다. AX 전환을 추진할 때도 보안 점검을 함께 설계하는 것이 중요합니다.",
-      "source": "데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMENMNFVsM3dVSFY2OWxmWk5HcWhtc3JuLVVGNTRpVEh0RTBDeEY0emt6eE84eUZlVXJobFVwMGtDT0o3WS1sX0NlYUdYZy15NklqNFE0LWZjYkdlc3NONW1HbmZZLVRBTVloeQ?oc=5"
+      "perspective": "스마트팩토리 도입의 출발점은 새 장비보다 현장 데이터와 업무 흐름의 정리입니다. 오래된 생산·출하 시스템을 단계적으로 전환해야 투자 효과가 실제 현장 성과로 이어집니다.",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGJ5UEEwVzh2eGVud1J6ZjR4cmVsWWV2RlhCRW9LWU1qaUlQNGliZThjVmlhNThNTGtEMVE1TWxmcS1XNHkyN2k0VEFCemFFVkJDbzhVQjEwZmctQ2FaMlNVTW5sN1ZacWhxcU5FWGlNWEpqUmlpbi14MTJJMmlJVg?oc=5"
     }
   ]
 }
