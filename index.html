@@ -846,8 +846,8 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow">News</p>
-      <h2>매일 가장 중요한 소식 2건</h2>
-      <p>AI, AX·제조, 보안 분야 소식 중 매일 가장 중요한 2건만 골라 요약하고, 제너리의 관점을 함께 적습니다.</p>
+      <h2>뉴스 게시판</h2>
+      <p>AI, AX·제조, 보안 분야 소식 중 매일 가장 중요한 2건을 골라 요약하고, 제너리의 관점을 함께 적습니다. 지난 소식도 목록으로 계속 쌓입니다.</p>
     </div>
     <div class="news-filters" id="newsFilters" role="tablist" aria-label="뉴스 분류 필터">
       <button class="filter-btn active" data-filter="전체">전체</button>
@@ -858,6 +858,7 @@ footer a:hover{color:#fff}
     <div class="news-list" id="newsList">
       <div class="news-state"><div class="spinner"></div>뉴스를 불러오는 중입니다…</div>
     </div>
+    <div style="text-align:center;margin-top:28px"><button class="filter-btn" id="newsMore" style="display:none">지난 소식 더 보기</button></div>
   </div>
 </section>
 
@@ -1140,7 +1141,7 @@ footer a:hover{color:#fff}
 
   /* News */
   var newsList = document.getElementById("newsList");
-  var newsItems = [], activeFilter = "전체";
+  var newsItems = [], activeFilter = "전체", newsShown = 10;
   function esc(s){
     return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
       return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
@@ -1161,6 +1162,8 @@ footer a:hover{color:#fff}
       newsList.innerHTML = '<div class="news-state">아직 등록된 뉴스가 없습니다.<br>새 소식이 올라오면 이곳에서 확인하실 수 있습니다.</div>';
       return;
     }
+    var totalFiltered = items.length; items = items.slice(0, newsShown);
+    document.getElementById("newsMore").style.display = totalFiltered > newsShown ? "" : "none";
     newsList.innerHTML = items.map(function(it){
       var title = it.title || "";
       var date = it.date || it.publishedAt || it.published_at || "";
@@ -1188,10 +1191,11 @@ footer a:hover{color:#fff}
     if (!btn) return;
     document.querySelectorAll(".filter-btn").forEach(function(b){ b.classList.remove("active"); });
     btn.classList.add("active");
-    activeFilter = btn.getAttribute("data-filter");
+    activeFilter = btn.getAttribute("data-filter"); newsShown = 10;
     renderNews();
   });
-  fetch("data/news.json", {headers: {"Accept": "application/json"}})
+  document.getElementById("newsMore").addEventListener("click", function(){ newsShown += 10; renderNews(); });
+  fetch("/api/news?limit=200", {headers: {"Accept": "application/json"}})
     .then(function(res){
       if (!res.ok) throw new Error("HTTP " + res.status);
       return res.json();
@@ -1201,8 +1205,12 @@ footer a:hover{color:#fff}
       renderNews();
     })
     .catch(function(){
-      newsItems = [];
-      newsList.innerHTML = '<div class="news-state">뉴스를 불러오지 못했습니다.<br>잠시 후 다시 확인해 주세요.</div>';
+      return fetch("data/news.json").then(function(r){return r.json();}).then(function(data){
+        newsItems = data.items || []; renderNews();
+      }).catch(function(){
+        newsItems = [];
+        newsList.innerHTML = '<div class="news-state">뉴스를 불러오지 못했습니다.<br>잠시 후 다시 확인해 주세요.</div>';
+      });
     });
 
   /* Inquiry form */
@@ -1212,6 +1220,28 @@ footer a:hover{color:#fff}
   function showMsg(ok, text){
     formMsg.className = "form-msg " + (ok ? "ok" : "err");
     formMsg.textContent = text;
+  }
+  // 전송 서비스가 응답하지 않을 때 1분 넘게 기다리지 않도록 8초에서 끊는다.
+  function fetchWithTimeout(url, options){
+    if (!window.AbortController) return fetch(url, options);
+    var controller = new AbortController();
+    var timer = setTimeout(function(){ controller.abort(); }, 8000);
+    options = options || {};
+    options.signal = controller.signal;
+    return fetch(url, options).finally(function(){ clearTimeout(timer); });
+  }
+  // 자동 전송이 실패해도 문의 내용이 사라지지 않게, 입력값이 채워진 메일 링크를 보여준다.
+  function showMailFallback(payload){
+    showMsg(false, "자동 전송이 잠시 되지 않습니다. 아래 링크를 누르면 입력하신 내용이 채워진 메일이 열립니다. 보내기만 눌러 주세요. ");
+    var subject = "[제너리 홈페이지 문의] " + payload.topic + " - " + payload.name;
+    var body = "이름: " + payload.name + "\n연락처: " + payload.contact +
+      "\n이메일: " + payload.email + "\n문의 주제: " + payload.topic +
+      "\n\n" + payload.message;
+    var link = document.createElement("a");
+    link.href = "mailto:sales@generi.cloud?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+    link.textContent = "sales@generi.cloud로 문의 메일 보내기";
+    formMsg.appendChild(link);
   }
   form.addEventListener("submit", function(e){
     e.preventDefault();
@@ -1240,14 +1270,14 @@ footer a:hover{color:#fff}
     submitBtn.textContent = "보내는 중…";
     formMsg.className = "form-msg"; formMsg.textContent = "";
     // 1) 서버 API: DB 저장(+환경변수 있으면 메일)  2) 브라우저에서 FormSubmit으로 담당자 메일 발송
-    var apiCall = fetch("/api/inquiry", {
+    var apiCall = fetchWithTimeout("/api/inquiry", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
       body: JSON.stringify(payload)
     }).then(function(res){
       return res.json().catch(function(){ return {}; });
     }).catch(function(){ return {}; });
-    var mailCall = fetch("https://formsubmit.co/ajax/sales@generi.cloud", {
+    var mailCall = fetchWithTimeout("https://formsubmit.co/ajax/sales@generi.cloud", {
       method: "POST",
       headers: {"Content-Type": "application/json", "Accept": "application/json"},
       body: JSON.stringify({
@@ -1274,7 +1304,7 @@ footer a:hover{color:#fff}
         showMsg(true, text);
         form.reset();
       } else {
-        showMsg(false, "문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 sales@generi.cloud로 메일을 보내 주세요.");
+        showMailFallback(payload);
       }
     })
     .finally(function(){
