@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 기초 — 무엇부터 시작할까</title>
+<style>
+:root{--navy:#2C4B76;--deep:#22406A;--gold:#D9A441;--orange:#E66F51;--teal:#35B8C0;--blue:#398CB1;--white:#FFFFFF;--sub:#C9D3E0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--navy);color:var(--white);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Nanum Gothic",system-ui,sans-serif;display:flex;justify-content:center}
+.app{width:100%;max-width:480px;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:20px 20px 24px}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--sub);font-size:14px}
+.dots{display:flex;gap:6px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--sub);opacity:.35}
+.dots i.on{background:var(--gold);opacity:1}
+.stage{flex:1;position:relative;margin-top:18px}
+.step{display:none;flex-direction:column}
+.step.on{display:flex;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.num{color:var(--gold);font-weight:800;font-size:15px;letter-spacing:.08em}
+h1{font-size:26px;line-height:1.35;margin:8px 0 14px;word-break:keep-all}
+h1::after{content:"";display:block;width:48px;height:4px;background:var(--gold);border-radius:2px;margin-top:12px}
+p{color:var(--sub);font-size:17px;line-height:1.7;word-break:keep-all;margin-top:14px}
+
+/* 그림(아트) 패널 */
+.art{margin-top:6px;background:var(--deep);border:1px solid rgba(201,211,224,.18);border-radius:16px;padding:18px 16px;min-height:232px;display:flex;flex-direction:column;justify-content:center;gap:14px;overflow:hidden}
+.svg{width:100%;height:auto;display:block}
+
+/* 1단계 */
+.flowrow{display:flex;align-items:center;justify-content:center;gap:8px}
+.bub{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px}
+.me{border:2px solid var(--gold);color:var(--gold)}
+.ai{background:var(--orange);color:#fff;animation:pulse 1.8s ease-in-out .9s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(230,111,81,.55)}50%{box-shadow:0 0 0 14px rgba(230,111,81,0)}}
+.line{width:86px;height:2px;background:rgba(201,211,224,.3);position:relative;overflow:hidden;border-radius:2px}
+.line i{position:absolute;top:-3px;left:-45%;width:45%;height:8px;border-radius:4px;background:var(--gold);animation:slide 1.2s linear infinite}
+@keyframes slide{to{left:100%}}
+.chips{display:flex;gap:8px;justify-content:center}
+.chips span{background:rgba(217,164,65,.16);color:var(--gold);border:1px solid rgba(217,164,65,.5);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;opacity:0;animation:pop .45s ease forwards}
+.chips span:nth-child(1){animation-delay:.3s}
+.chips span:nth-child(2){animation-delay:.7s}
+.chips span:nth-child(3){animation-delay:1.1s}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.9)}to{opacity:1;transform:none}}
+
+/* 2단계 그래프 */
+.ln{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1s ease-out .15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.enddot{fill:var(--orange);opacity:0;animation:dot .3s ease-out .95s forwards}
+@keyframes dot{to{opacity:1}}
+.base{stroke:rgba(201,211,224,.35);stroke-width:2}
+.tl{fill:var(--sub);font-size:15px;font-weight:700}
+.tl2{fill:var(--white);font-size:18px;font-weight:800}
+.tl3{fill:var(--gold);font-size:18px;font-weight:800}
+.bars{display:flex;flex-direction:column;gap:8px}
+.barrow{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sub)}
+.barrow b{width:34px;color:var(--white);font-weight:700}
+.track{flex:1;height:14px;border-radius:7px;background:rgba(201,211,224,.18);overflow:hidden}
+.track i{display:block;height:100%;border-radius:7px;width:0;animation:grow 1.1s ease-out .2s forwards}
+.b1{background:var(--sub)}
+.b2{background:var(--orange)}
+@keyframes grow{to{width:var(--w)}}
+.barrow em{width:42px;text-align:right;font-style:normal;color:var(--gold);font-weight:800}
+
+/* 3단계 */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.col{background:rgba(255,255,255,.05);border:1px solid rgba(201,211,224,.2);border-radius:12px;padding:12px 8px;text-align:center;animation:hl 3s ease-in-out infinite}
+.col:nth-child(2){animation-delay:1s}
+.col:nth-child(3){animation-delay:2s}
+@keyframes hl{0%,30%{border-color:rgba(217,164,65,.9);box-shadow:0 0 0 2px rgba(217,164,65,.25)}35%,100%{border-color:rgba(201,211,224,.2);box-shadow:none}}
+.col b{display:block;font-size:16px;margin-bottom:6px}
+.col span{display:block;font-size:13px;color:var(--sub);line-height:1.5}
+.col .ic{font-size:26px;margin-bottom:6px}
+
+/* 4단계 */
+.mini{list-style:none;display:flex;flex-direction:column;gap:10px}
+.mini li{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--white);opacity:0;transform:translateX(-10px);animation:slidein .45s ease forwards}
+.mini li:nth-child(1){animation-delay:.2s}
+.mini li:nth-child(2){animation-delay:.7s}
+.mini li:nth-child(3){animation-delay:1.2s}
+@keyframes slidein{to{opacity:1;transform:none}}
+.mini li i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#1b2d47;display:grid;place-items:center;font-size:14px;font-weight:800;flex:none}
+.mini li:last-child i{background:var(--teal);color:#0d2233}
+.timer{display:flex;justify-content:center}
+.timer svg{width:120px;height:120px}
+.ringbg{fill:none;stroke:rgba(201,211,224,.22);stroke-width:8}
+.ring{fill:none;stroke:var(--gold);stroke-width:8;stroke-linecap:round;stroke-dasharray:276;stroke-dashoffset:276;transform:rotate(-90deg);transform-origin:60px 60px;animation:ring 2.4s ease-out .3s forwards}
+@keyframes ring{to{stroke-dashoffset:0}}
+.tnum{fill:var(--white);font-size:22px;font-weight:800}
+
+/* 5단계 */
+.warn{display:flex;flex-direction:column;gap:8px}
+.warn div{display:flex;gap:10px;align-items:center;background:rgba(230,111,81,.12);border-left:4px solid var(--orange);border-radius:8px;padding:10px 12px;font-size:15px;opacity:0;animation:slidein .45s ease forwards}
+.warn div:nth-child(1){animation-delay:.15s}
+.warn div:nth-child(2){animation-delay:.5s}
+.warn div:nth-child(3){animation-delay:.85s}
+.warn em{font-style:normal;font-size:20px}
+
+/* 동영상 자리 */
+.video{margin-top:12px;width:100%;aspect-ratio:16/9;border:2px dashed rgba(201,211,224,.55);border-radius:12px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--sub);font-size:13px;background:rgba(255,255,255,.03)}
+.video b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-size:12px}
+
+.nav{display:flex;gap:10px;margin-top:20px}
+button{font:inherit;font-size:17px;font-weight:700;border:0;border-radius:12px;padding:15px 18px;cursor:pointer;min-height:52px}
+.next{flex:1;background:var(--orange);color:var(--white)}
+.prev{background:transparent;color:var(--sub);border:1px solid var(--sub)}
+.prev[hidden]{display:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:360px){h1{font-size:23px}p{font-size:16px}}
+</style>
+</head>
+<body>
+<main class="app">
+  <div class="top"><span>AI 기초 — 무엇부터 시작할까</span><div class="dots" id="dots"></div></div>
+  <div class="stage" id="stage">
+
+    <section class="step" data-i="0" aria-label="1단계">
+      <div class="num">1 / 5</div>
+      <h1>AI는 내 일을 돕는 어시스트</h1>
+      <div class="art">
+        <div class="flowrow">
+          <div class="bub me">나</div>
+          <div class="line"><i></i></div>
+          <div class="bub ai">AI</div>
+        </div>
+        <div class="chips"><span>초안</span><span>정리</span><span>찾기</span></div>
+      </div>
+      <div class="video"><b>▶</b> 동영상 자리 · 15~20초</div>
+      <p>AI는 일을 대신 책임지는 사람이 아니라, 옆에서 거드는 어시스트예요.<br>결정과 마무리는 언제나 내가 해요.</p>
+    </section>
+
+    <section class="step" data-i="1" aria-label="2단계">
+      <div class="num">2 / 5</div>
+      <h1>무엇을 맡길 수 있나</h1>
+      <div class="art">
+        <svg class="svg" viewBox="0 0 400 168" aria-hidden="true">
+          <line class="base" x1="24" y1="140" x2="386" y2="140"></line>
+          <polyline class="ln" points="36,42 130,62 230,96 340,128"></polyline>
+          <circle class="enddot" cx="340" cy="128" r="7"></circle>
+          <text class="tl2" x="40" y="32">60분</text>
+          <text class="tl3" x="298" y="164">10분</text>
+          <text class="tl" x="150" y="164">AI와 함께하면</text>
+        </svg>
+        <div class="bars">
+          <div class="barrow"><b>혼자</b><div class="track"><i class="b1" style="--w:78%"></i></div><em>60분</em></div>
+          <div class="barrow"><b>AI와</b><div class="track"><i class="b2" style="--w:16%"></i></div><em>10분</em></div>
+        </div>
+      </div>
+      <div class="video"><b>▶</b> 동영상 자리 · 15~20초</div>
+      <p>글 초안, 요약, 번역, 자료 찾기처럼 반복되는 일을 맡길 수 있어요.<br>처음엔 작고 쉬운 일부터 맡겨 보세요.</p>
+    </section>
+
+    <section class="step" data-i="2" aria-label="3단계">
+      <div class="num">3 / 5</div>
+      <h1>도구 세 갈래</h1>
+      <div class="art">
+        <div class="three">
+          <div class="col"><div class="ic">💬</div><b>챗봇</b><span>물어보면 답해요</span></div>
+          <div class="col"><div class="ic">🧭</div><b>내 비서</b><span>일정·서비스까지 챙겨요</span></div>
+          <div class="col"><div class="ic">⚙️</div><b>자동화</b><span>정해 둔 일을 반복해요</span></div>
+        </div>
+      </div>
+      <div class="video"><b>▶</b> 동영상 자리 · 15~20초</div>
+      <p>챗봇은 물어보면 답해 줘요. 내 비서는 내 일정과 서비스까지 챙겨요.<br>필요한 만큼만 고르면 돼요.</p>
+    </section>
+
+    <section class="step" data-i="3" aria-label="4단계">
+      <div class="num">4 / 5</div>
+      <h1>오늘 바로 해볼 것 하나</h1>
+      <div class="art">
+        <div class="timer">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="ringbg" cx="60" cy="60" r="44"></circle>
+            <circle class="ring" cx="60" cy="60" r="44"></circle>
+            <text class="tnum" x="60" y="68" text-anchor="middle">5분</text>
+          </svg>
+        </div>
+        <ol class="mini">
+          <li><i>1</i>초안 맡기기</li>
+          <li><i>2</i>내 말투로 고치기</li>
+          <li><i>3</i>끝</li>
+        </ol>
+      </div>
+      <div class="video"><b>▶</b> 동영상 자리 · 15~20초</div>
+      <p>오늘 쓸 메일이나 공지 하나를 AI에게 초안으로 맡겨 보세요.<br>받은 글을 읽고 내 말투로 한 번만 고치면 끝이에요.</p>
+    </section>
+
+    <section class="step" data-i="4" aria-label="5단계">
+      <div class="num">5 / 5</div>
+      <h1>주의할 점</h1>
+      <div class="art">
+        <div class="warn">
+          <div><em>🔍</em> AI가 한 말은 사실인지 꼭 한 번 확인</div>
+          <div><em>🔒</em> 주민번호·비밀번호·고객 정보는 입력 금지</div>
+          <div><em>🙋</em> 중요한 결정은 사람이 마지막에 확인</div>
+        </div>
+      </div>
+      <div class="video"><b>▶</b> 동영상 자리 · 15~20초</div>
+      <p>AI가 한 말은 사실인지 꼭 한 번 확인하세요.<br>주민번호, 비밀번호, 고객 정보는 입력하지 마세요.</p>
+    </section>
+
+  </div>
+  <div class="nav">
+    <button class="prev" id="prev" hidden>이전</button>
+    <button class="next" id="next">다음</button>
+  </div>
+</main>
+<script>
+(function(){
+  var steps=document.querySelectorAll('.step'),dots=document.getElementById('dots'),
+      next=document.getElementById('next'),prev=document.getElementById('prev'),i=0;
+  steps.forEach(function(){dots.appendChild(document.createElement('i'))});
+  function show(n){
+    i=Math.max(0,Math.min(steps.length-1,n));
+    steps.forEach(function(s,k){s.classList.toggle('on',k===i)});
+    dots.querySelectorAll('i').forEach(function(d,k){d.classList.toggle('on',k===i)});
+    prev.hidden=(i===0);
+    next.textContent=(i===steps.length-1)?'처음으로':'다음';
+    window.scrollTo(0,0);
+  }
+  next.onclick=function(){show(i===steps.length-1?0:i+1)};
+  prev.onclick=function(){show(i-1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight')show(i+1);
+    if(e.key==='ArrowLeft')show(i-1);
+  });
+  var x0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;
+    if(Math.abs(dx)>60)show(dx<0?i+1:i-1);
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>
